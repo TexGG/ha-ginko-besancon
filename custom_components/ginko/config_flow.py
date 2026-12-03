@@ -40,6 +40,7 @@ from .api import (
     Stop,
 )
 from .const import (
+    BASE_URL,
     CONF_NB_DEPARTURES,
     CONF_SCAN_INTERVAL,
     CONF_STOP_NAMES,
@@ -211,7 +212,10 @@ class GinkoConfigFlow(ConfigFlow, domain=DOMAIN):
                 self._api_key, self._stops = api_key, stops
                 return await self.async_step_stops()
         return self.async_show_form(
-            step_id="user", data_schema=API_KEY_SCHEMA, errors=errors
+            step_id="user",
+            data_schema=API_KEY_SCHEMA,
+            errors=errors,
+            description_placeholders={"api_url": f"{BASE_URL}/"},
         )
 
     async def async_step_stops(

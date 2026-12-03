@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Clé d'API Ginko",
-        "description": "Saisissez votre clé d'API Ginko. Une clé temporaire valable 24 h peut être générée sur https://api.ginko.voyage/.",
+        "description": "Saisissez votre clé d'API Ginko. Une clé temporaire valable 24 h peut être générée sur {api_url}.",
         "data": { "api_key": "Clé d'API" }
       },
       "stops": {

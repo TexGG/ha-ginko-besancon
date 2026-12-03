@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Ginko API key",
-        "description": "Enter your Ginko API key. A temporary 24 h key can be generated on https://api.ginko.voyage/.",
+        "description": "Enter your Ginko API key. A temporary 24 h key can be generated on {api_url}.",
         "data": { "api_key": "API key" }
       },
       "stops": {
