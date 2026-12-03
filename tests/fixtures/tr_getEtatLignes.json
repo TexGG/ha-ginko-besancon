@@ -1,0 +1,1090 @@
+{
+ "ok": true,
+ "objets": [
+  {
+   "idLigne": "151",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "T1",
+   "couleurFond": "00abc4",
+   "etat": 1
+  },
+  {
+   "idLigne": "152",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "T2",
+   "couleurFond": "b7007a",
+   "etat": 1
+  },
+  {
+   "idLigne": "110",
+   "couleurTexte": "FFF100",
+   "numLignePublic": "Plan B",
+   "couleurFond": "1E191A",
+   "etat": 5
+  },
+  {
+   "idLigne": "3",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "L3",
+   "couleurFond": "006AB3",
+   "etat": 1
+  },
+  {
+   "idLigne": "4",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "L4",
+   "couleurFond": "E2001A",
+   "etat": 2
+  },
+  {
+   "idLigne": "5",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "L5",
+   "couleurFond": "1FA22E",
+   "etat": 1
+  },
+  {
+   "idLigne": "6",
+   "couleurTexte": "000000",
+   "numLignePublic": "L6",
+   "couleurFond": "FFE500",
+   "etat": 1
+  },
+  {
+   "idLigne": "7",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "7",
+   "couleurFond": "A74C21",
+   "etat": 1
+  },
+  {
+   "idLigne": "8",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "8",
+   "couleurFond": "00396B",
+   "etat": 2
+  },
+  {
+   "idLigne": "9",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "9",
+   "couleurFond": "F29400",
+   "etat": 5
+  },
+  {
+   "idLigne": "10",
+   "couleurTexte": "000000",
+   "numLignePublic": "10",
+   "couleurFond": "CECB00",
+   "etat": 1
+  },
+  {
+   "idLigne": "11",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "11",
+   "couleurFond": "C592BE",
+   "etat": 1
+  },
+  {
+   "idLigne": "12",
+   "couleurTexte": "000000",
+   "numLignePublic": "12",
+   "couleurFond": "7BC6BC",
+   "etat": 4
+  },
+  {
+   "idLigne": "20",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "20",
+   "couleurFond": "5C6970",
+   "etat": 4
+  },
+  {
+   "idLigne": "21",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "21",
+   "couleurFond": "5C6970",
+   "etat": 1
+  },
+  {
+   "idLigne": "22",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "22",
+   "couleurFond": "5C6970",
+   "etat": 1
+  },
+  {
+   "idLigne": "23",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "23",
+   "couleurFond": "5C6970",
+   "etat": 1
+  },
+  {
+   "idLigne": "24",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "24",
+   "couleurFond": "5C6970",
+   "etat": 1
+  },
+  {
+   "idLigne": "51",
+   "couleurTexte": "009EE0",
+   "numLignePublic": "51",
+   "couleurFond": "FFFFFF",
+   "etat": 1
+  },
+  {
+   "idLigne": "52",
+   "couleurTexte": "009EE0",
+   "numLignePublic": "52",
+   "couleurFond": "FFFFFF",
+   "etat": 1
+  },
+  {
+   "idLigne": "53",
+   "couleurTexte": "009EE0",
+   "numLignePublic": "53",
+   "couleurFond": "FFFFFF",
+   "etat": 1
+  },
+  {
+   "idLigne": "54",
+   "couleurTexte": "009EE0",
+   "numLignePublic": "54",
+   "couleurFond": "FFFFFF",
+   "etat": 2
+  },
+  {
+   "idLigne": "55",
+   "couleurTexte": "009EE0",
+   "numLignePublic": "55",
+   "couleurFond": "FFFFFF",
+   "etat": 1
+  },
+  {
+   "idLigne": "56",
+   "couleurTexte": "009EE0",
+   "numLignePublic": "56",
+   "couleurFond": "FFFFFF",
+   "etat": 1
+  },
+  {
+   "idLigne": "57",
+   "couleurTexte": "009EE0",
+   "numLignePublic": "57",
+   "couleurFond": "FFFFFF",
+   "etat": 1
+  },
+  {
+   "idLigne": "58",
+   "couleurTexte": "009EE0",
+   "numLignePublic": "58",
+   "couleurFond": "FFFFFF",
+   "etat": 1
+  },
+  {
+   "idLigne": "59",
+   "couleurTexte": "009EE0",
+   "numLignePublic": "59",
+   "couleurFond": "FFFFFF",
+   "etat": 1
+  },
+  {
+   "idLigne": "61",
+   "couleurTexte": "EE7B00",
+   "numLignePublic": "61",
+   "couleurFond": "FFFFFF",
+   "etat": 5
+  },
+  {
+   "idLigne": "62",
+   "couleurTexte": "EE7B00",
+   "numLignePublic": "62",
+   "couleurFond": "FFFFFF",
+   "etat": 1
+  },
+  {
+   "idLigne": "63",
+   "couleurTexte": "EE7B00",
+   "numLignePublic": "63",
+   "couleurFond": "FFFFFF",
+   "etat": 1
+  },
+  {
+   "idLigne": "64",
+   "couleurTexte": "EE7B00",
+   "numLignePublic": "64",
+   "couleurFond": "FFFFFF",
+   "etat": 1
+  },
+  {
+   "idLigne": "65",
+   "couleurTexte": "EE7B00",
+   "numLignePublic": "65",
+   "couleurFond": "FFFFFF",
+   "etat": 1
+  },
+  {
+   "idLigne": "66",
+   "couleurTexte": "EE7B00",
+   "numLignePublic": "66",
+   "couleurFond": "FFFFFF",
+   "etat": 5
+  },
+  {
+   "idLigne": "67",
+   "couleurTexte": "EE7B00",
+   "numLignePublic": "67",
+   "couleurFond": "FFFFFF",
+   "etat": 1
+  },
+  {
+   "idLigne": "68",
+   "couleurTexte": "EE7B00",
+   "numLignePublic": "68",
+   "couleurFond": "FFFFFF",
+   "etat": 1
+  },
+  {
+   "idLigne": "71",
+   "couleurTexte": "D2528B",
+   "numLignePublic": "71",
+   "couleurFond": "FFFFFF",
+   "etat": 1
+  },
+  {
+   "idLigne": "72",
+   "couleurTexte": "D2528B",
+   "numLignePublic": "72",
+   "couleurFond": "FFFFFF",
+   "etat": 1
+  },
+  {
+   "idLigne": "73",
+   "couleurTexte": "D2528B",
+   "numLignePublic": "73",
+   "couleurFond": "FFFFFF",
+   "etat": 1
+  },
+  {
+   "idLigne": "74",
+   "couleurTexte": "D2528B",
+   "numLignePublic": "74",
+   "couleurFond": "FFFFFF",
+   "etat": 1
+  },
+  {
+   "idLigne": "75",
+   "couleurTexte": "D2528B",
+   "numLignePublic": "75",
+   "couleurFond": "FFFFFF",
+   "etat": 1
+  },
+  {
+   "idLigne": "76",
+   "couleurTexte": "D2528B",
+   "numLignePublic": "76",
+   "couleurFond": "FFFFFF",
+   "etat": 1
+  },
+  {
+   "idLigne": "81",
+   "couleurTexte": "009036",
+   "numLignePublic": "81",
+   "couleurFond": "FFFFFF",
+   "etat": 1
+  },
+  {
+   "idLigne": "82",
+   "couleurTexte": "009036",
+   "numLignePublic": "82",
+   "couleurFond": "FFFFFF",
+   "etat": 4
+  },
+  {
+   "idLigne": "83",
+   "couleurTexte": "009036",
+   "numLignePublic": "83",
+   "couleurFond": "FFFFFF",
+   "etat": 1
+  },
+  {
+   "idLigne": "84",
+   "couleurTexte": "009036",
+   "numLignePublic": "84",
+   "couleurFond": "FFFFFF",
+   "etat": 1
+  },
+  {
+   "idLigne": "85",
+   "couleurTexte": "009036",
+   "numLignePublic": "85",
+   "couleurFond": "FFFFFF",
+   "etat": 1
+  },
+  {
+   "idLigne": "86",
+   "couleurTexte": "009036",
+   "numLignePublic": "86",
+   "couleurFond": "FFFFFF",
+   "etat": 1
+  },
+  {
+   "idLigne": "87",
+   "couleurTexte": "009036",
+   "numLignePublic": "87",
+   "couleurFond": "FFFFFF",
+   "etat": 1
+  },
+  {
+   "idLigne": "99",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "Ginko Cliniques",
+   "couleurFond": "E2001A",
+   "etat": 3
+  },
+  {
+   "idLigne": "98",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "Ginko Hôpital",
+   "couleurFond": "006AB3",
+   "etat": 3
+  },
+  {
+   "idLigne": "501",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "Proxi A",
+   "couleurFond": "ed145b",
+   "etat": 1
+  },
+  {
+   "idLigne": "502",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "Proxi B",
+   "couleurFond": "ed145b",
+   "etat": 1
+  },
+  {
+   "idLigne": "503",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "Proxi C",
+   "couleurFond": "ed145b",
+   "etat": 1
+  },
+  {
+   "idLigne": "504",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "Proxi D",
+   "couleurFond": "ed145b",
+   "etat": 1
+  },
+  {
+   "idLigne": "505",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "Proxi E",
+   "couleurFond": "ed145b",
+   "etat": 1
+  },
+  {
+   "idLigne": "506",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "Proxi F",
+   "couleurFond": "ed145b",
+   "etat": 1
+  },
+  {
+   "idLigne": "507",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "Proxi G",
+   "couleurFond": "ed145b",
+   "etat": 1
+  },
+  {
+   "idLigne": "508",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "Proxi H",
+   "couleurFond": "ed145b",
+   "etat": 1
+  },
+  {
+   "idLigne": "509",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "Proxi I",
+   "couleurFond": "ed145b",
+   "etat": 1
+  },
+  {
+   "idLigne": "510",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "Proxi J",
+   "couleurFond": "ed145b",
+   "etat": 1
+  },
+  {
+   "idLigne": "511",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "Proxi K",
+   "couleurFond": "ed145b",
+   "etat": 1
+  },
+  {
+   "idLigne": "512",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "Proxi L",
+   "couleurFond": "ed145b",
+   "etat": 1
+  },
+  {
+   "idLigne": "513",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "Proxi M",
+   "couleurFond": "ed145b",
+   "etat": 4
+  },
+  {
+   "idLigne": "514",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "Proxi N",
+   "couleurFond": "ed145b",
+   "etat": 1
+  },
+  {
+   "idLigne": "515",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "Proxi O",
+   "couleurFond": "ed145b",
+   "etat": 1
+  },
+  {
+   "idLigne": "521",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "Proxi TGV 1",
+   "couleurFond": "ed145b",
+   "etat": 5
+  },
+  {
+   "idLigne": "522",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "Proxi TGV 2",
+   "couleurFond": "ed145b",
+   "etat": 1
+  },
+  {
+   "idLigne": "523",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "Proxi TGV 3",
+   "couleurFond": "ed145b",
+   "etat": 1
+  },
+  {
+   "idLigne": "524",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "Proxi TGV 4",
+   "couleurFond": "ed145b",
+   "etat": 1
+  },
+  {
+   "idLigne": "31",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D1",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "32",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D2",
+   "couleurFond": "E8526B",
+   "etat": 5
+  },
+  {
+   "idLigne": "33",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D3",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "34",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D4",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "35",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D5",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "36",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D6",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "37",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D7",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "38",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D8",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "39",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D9",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "40",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D10",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "41",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D11",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "105",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D101",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "104",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D104",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "109",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D110",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "111",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D111",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "112",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D112",
+   "couleurFond": "E8526B",
+   "etat": 2
+  },
+  {
+   "idLigne": "114",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D114",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "122",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D122",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "123",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D123",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "124",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D124",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "125",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D125",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "126",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D126",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "127",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D127",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "128",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D128",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "129",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D129",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "201",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D201",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "202",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D202",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "203",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D203",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "205",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D205",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "206",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D206",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "208",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D208",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "210",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D210",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "211",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D211",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "212",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D212",
+   "couleurFond": "E8526B",
+   "etat": 5
+  },
+  {
+   "idLigne": "220",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D220",
+   "couleurFond": "E8526B",
+   "etat": 2
+  },
+  {
+   "idLigne": "221",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D221",
+   "couleurFond": "E8526B",
+   "etat": 2
+  },
+  {
+   "idLigne": "222",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D222",
+   "couleurFond": "E8526B",
+   "etat": 2
+  },
+  {
+   "idLigne": "223",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D223",
+   "couleurFond": "E8526B",
+   "etat": 2
+  },
+  {
+   "idLigne": "224",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D224",
+   "couleurFond": "E8526B",
+   "etat": 5
+  },
+  {
+   "idLigne": "225",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D225",
+   "couleurFond": "E8526B",
+   "etat": 2
+  },
+  {
+   "idLigne": "226",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D226",
+   "couleurFond": "E8526B",
+   "etat": 2
+  },
+  {
+   "idLigne": "227",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D227",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "231",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D231",
+   "couleurFond": "E8526B",
+   "etat": 5
+  },
+  {
+   "idLigne": "232",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D232",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "233",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D233",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "234",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D234",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "235",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D235",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "236",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D236",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "237",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D237",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "238",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D238",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "239",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D239",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "240",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D240",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "241",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D241",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "242",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D242",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "243",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D243",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "244",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D244",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "245",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D245",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "246",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D246",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "247",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D247",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "248",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D248",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "301",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D301",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "310",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D310",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "311",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D311",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "312",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D312",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "313",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D313",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "314",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D314",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "323",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D323",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "324",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D324",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "401",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D401",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "402",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D402",
+   "couleurFond": "E8526B",
+   "etat": 4
+  },
+  {
+   "idLigne": "403",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D403",
+   "couleurFond": "E8526B",
+   "etat": 2
+  },
+  {
+   "idLigne": "404",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D404",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "405",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D405",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "406",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D406",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "407",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D407",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "410",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D410",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "411",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D411",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "412",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D412",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "413",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D413",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "414",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D414",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "415",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D415",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "416",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D416",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "417",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D417",
+   "couleurFond": "E8526B",
+   "etat": 4
+  },
+  {
+   "idLigne": "418",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D418",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "420",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D420",
+   "couleurFond": "E8526B",
+   "etat": 1
+  },
+  {
+   "idLigne": "421",
+   "couleurTexte": "FFFFFF",
+   "numLignePublic": "D421",
+   "couleurFond": "E8526B",
+   "etat": 1
+  }
+ ]
+}

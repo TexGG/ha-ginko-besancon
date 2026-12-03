@@ -1,0 +1,392 @@
+{
+ "ok": true,
+ "objets": [
+  {
+   "arrets": [
+    "MISERE08"
+   ],
+   "titre": "Miserey - DEA",
+   "idEvenement": 3777,
+   "texte": "<div class=\"gk-mivMessage\"><p>La ligne <strong><span class=\"gk-miv-line-picto\" data-num-ligne=\"231\" style=\"display:inline-block;min-width:1.4em;padding:0 .25em;border-radius:.2em;background-color:#E8526B;color:#FFFFFF;font-weight:700;line-height:1.2;text-align:center;\">D231</span></strong> est déviée (miserey - DEA).</p> <p>&#128197; Du mardi 1 à 16h00 au mercredi 9 décembre à la fin du service.</p><div class=\"perturbation-detail\">\n  <p>&#128992; L'arrêt <strong>Grande Charrière</strong> est temporairement déplacé.</p>\n  <p>✅ Un poteau provisoire se situe <strong>13 rue des mirabelles</strong> pour la direction Châtillon-le-Duc et <strong>14 rue de la grande charrière</strong> pour la direction Miserey.</p>\n</div><p>&#128073; Par où passe mon bus ?<br><a target=\"_blank\" href=\"https://iv.ginko.voyage/infotrafic/?id=1435\"><strong>Voir le plan de la déviation</strong></a></p></div>",
+   "etat": 5,
+   "jingle": 0,
+   "url": "https://www.ginko.voyage/info-trafic/?idevenement=3777",
+   "typeMessage": 0,
+   "lignes": [
+    "231"
+   ],
+   "estImage": false,
+   "priorite": 0,
+   "supports": [
+    3
+   ],
+   "id": 35091
+  },
+  {
+   "arrets": [
+    "MISERE07"
+   ],
+   "titre": "Miserey - DEA",
+   "idEvenement": 3777,
+   "texte": "<div class=\"gk-mivMessage\"><p>La ligne <strong><span class=\"gk-miv-line-picto\" data-num-ligne=\"66\" style=\"display:inline-block;min-width:1.4em;padding:0 .25em;border-radius:.2em;background-color:#FFFFFF;color:#EE7B00;font-weight:700;line-height:1.2;text-align:center;\">66</span></strong> est déviée (miserey - DEA).</p> <p>&#128197; Du mardi 1 à 16h00 au mercredi 9 décembre à la fin du service.</p><div class=\"perturbation-detail\">\n <p>&#128992; L'arrêt <strong>Grande Charrière</strong> est temporairement déplacé.</p>\n <p>✅ Un poteau provisoire se situe <strong>13 rue des mirabelles</strong> pour la direction Besançon - Pôle Temis et <strong>14 rue de la grande charrière</strong> pour la direction Les Auxons - Village.</p>\n</div><p>&#128073; Par où passe mon bus ?<br><a target=\"_blank\" href=\"https://iv.ginko.voyage/infotrafic/?id=1435\"><strong>Voir le plan de la déviation</strong></a></p></div>",
+   "etat": 5,
+   "jingle": 0,
+   "url": "https://www.ginko.voyage/info-trafic/?idevenement=3777",
+   "typeMessage": 0,
+   "lignes": [
+    "66"
+   ],
+   "estImage": false,
+   "priorite": 0,
+   "supports": [
+    3
+   ],
+   "id": 35092
+  },
+  {
+   "arrets": [
+    "MISERE07",
+    "MISERE08"
+   ],
+   "titre": "Miserey - DEA",
+   "idEvenement": 3777,
+   "texte": "<div class=\"gk-mivMessage\"><p>La ligne <strong><span class=\"gk-miv-line-picto\" data-num-ligne=\"212\" style=\"display:inline-block;min-width:1.4em;padding:0 .25em;border-radius:.2em;background-color:#E8526B;color:#FFFFFF;font-weight:700;line-height:1.2;text-align:center;\">D212</span></strong> est déviée (miserey - DEA).</p> <p>&#128197; Du mardi 1 à 16h00 au mercredi 9 décembre à la fin du service.</p><div class=\"perturbation-detail\">\n <p>&#128992; L'arrêt <strong>Grande Charrière</strong> est temporairement déplacé.</p>\n <p>✅ Un poteau provisoire se situe <strong>13 rue des mirabelles</strong> pour la direction Besançon, <strong>14 rue de la grande charrière</strong> pour la direction Miserey.</p>\n</div><p>&#128073; Par où passe mon bus ?<br><a target=\"_blank\" href=\"https://iv.ginko.voyage/infotrafic/?id=1435\"><strong>Voir le plan de la déviation</strong></a></p></div>",
+   "etat": 5,
+   "jingle": 0,
+   "url": "https://www.ginko.voyage/info-trafic/?idevenement=3777",
+   "typeMessage": 0,
+   "lignes": [
+    "212"
+   ],
+   "estImage": false,
+   "priorite": 0,
+   "supports": [
+    3
+   ],
+   "id": 35093
+  },
+  {
+   "arrets": [
+    "MISERE07",
+    "MISERE08"
+   ],
+   "titre": "Miserey - DEA",
+   "idEvenement": 3777,
+   "texte": "<div class=\"gk-mivMessage\"><p>La ligne <strong><span class=\"gk-miv-line-picto\" data-num-ligne=\"224\" style=\"display:inline-block;min-width:1.4em;padding:0 .25em;border-radius:.2em;background-color:#E8526B;color:#FFFFFF;font-weight:700;line-height:1.2;text-align:center;\">D224</span></strong> est déviée (miserey - DEA).</p> <p>&#128197; Du mardi 1 à 16h00 au mercredi 9 décembre à la fin du service.</p><div class=\"perturbation-detail\">\n <p>&#128992; L'arrêt <strong>Grande Charrière</strong> est temporairement déplacé.</p>\n <p>✅ Un poteau provisoire se situe <strong>13 rue des mirabelles</strong> pour la direction Pirey et <strong>14 rue de la grande charrière</strong> pour la direction Geneuille.</p>\n</div><p>&#128073; Par où passe mon bus ?<br><a target=\"_blank\" href=\"https://iv.ginko.voyage/infotrafic/?id=1435\"><strong>Voir le plan de la déviation</strong></a></p></div>",
+   "etat": 5,
+   "jingle": 0,
+   "url": "https://www.ginko.voyage/info-trafic/?idevenement=3777",
+   "typeMessage": 0,
+   "lignes": [
+    "224"
+   ],
+   "estImage": false,
+   "priorite": 0,
+   "supports": [
+    3
+   ],
+   "id": 35094
+  },
+  {
+   "arrets": [
+    "MISERE07"
+   ],
+   "titre": "Miserey - DEA",
+   "idEvenement": 3777,
+   "texte": "<div class=\"gk-mivMessage\"><p>La ligne <strong><span class=\"gk-miv-line-picto\" data-num-ligne=\"521\" style=\"display:inline-block;min-width:1.4em;padding:0 .25em;border-radius:.2em;background-color:#ed145b;color:#FFFFFF;font-weight:700;line-height:1.2;text-align:center;\">Proxi TGV 1</span></strong> est déviée (miserey - DEA).</p> <p>&#128197; Du mardi 1 à 16h00 au mercredi 9 décembre à la fin du service.</p><div class=\"perturbation-detail\">\n <p>❌ L'arrêt <strong>Grande Charrière</strong> n'est pas desservi en direction de Besançon.</p>\n <p>✅ Reportez-vous à <strong>poteau provisoire 13 rue des mirabelles</strong>.</p>\n</div><p>&#128073; Par où passe mon bus ?<br><a target=\"_blank\" href=\"https://iv.ginko.voyage/infotrafic/?id=1435\"><strong>Voir le plan de la déviation</strong></a></p></div>",
+   "etat": 5,
+   "jingle": 0,
+   "url": "https://www.ginko.voyage/info-trafic/?idevenement=3777",
+   "typeMessage": 0,
+   "lignes": [
+    "521"
+   ],
+   "estImage": false,
+   "priorite": 0,
+   "supports": [
+    3
+   ],
+   "id": 35095
+  },
+  {
+   "arrets": [
+    "CROIZ02",
+    "DOLTO02",
+    "PIEMONT2",
+    "UFRSANT1",
+    "VOLTAIR2",
+    "CROIZ01",
+    "DOLTO01",
+    "PIEMONT1",
+    "UFRSANT2",
+    "VOLTAIR1"
+   ],
+   "titre": "Travaux Rue  Pierre LEPINE",
+   "idEvenement": 3698,
+   "texte": "<div class=\"gk-mivMessage\"><p>La ligne <strong><span class=\"gk-miv-line-picto\" data-num-ligne=\"110\" style=\"display:inline-block;min-width:1.4em;padding:0 .25em;border-radius:.2em;background-color:#1E191A;color:#FFF100;font-weight:700;line-height:1.2;text-align:center;\">Plan B</span></strong> est déviée (travaux Rue  Pierre LEPINE).</p> <p>&#128197; Du lundi 6 janvier au jeudi 30 septembre.</p><p>&#128073; Par où passe mon bus ?<br><a target=\"_blank\" href=\"https://iv.ginko.voyage/infotrafic/?id=25041\"><strong>Voir le plan de la déviation</strong></a></p></div>",
+   "etat": 5,
+   "jingle": 0,
+   "url": "https://www.ginko.voyage/info-trafic/?idevenement=3698",
+   "typeMessage": 0,
+   "lignes": [
+    "110"
+   ],
+   "estImage": false,
+   "priorite": 0,
+   "supports": [
+    3
+   ],
+   "id": 33175
+  },
+  {
+   "arrets": [
+    "PIREY04"
+   ],
+   "titre": "Pirey - voirie",
+   "idEvenement": 3664,
+   "texte": "<div class=\"gk-mivMessage\"><p>La ligne <strong><span class=\"gk-miv-line-picto\" data-num-ligne=\"61\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(255, 255, 255); color: rgb(238, 123, 0); font-weight: 700; line-height: 1.2; text-align: center;\">61</span></strong> est déviée (pirey - voirie).</p> <p>&#128197; Du lundi 2 novembre à 14h00 au vendredi 1 janvier à la fin des travaux.</p><div class=\"perturbation-detail\">\n<p>❌ L'arrêt <strong>Monument</strong> n'est pas desservi en direction de Hauts du Chazal / Châteaufarine.</p>\n<p>✅ Reportez-vous à <strong>Pirey - Monument</strong>.</p>\n</div><p>&#128073; Par où passe mon bus ?<br><a target=\"_blank\" href=\"https://iv.ginko.voyage/infotrafic/?id=1428\"><strong>Voir le plan de la déviation</strong></a></p></div>",
+   "etat": 5,
+   "jingle": 0,
+   "url": "https://www.ginko.voyage/info-trafic/?idevenement=3664",
+   "typeMessage": 0,
+   "lignes": [
+    "61"
+   ],
+   "estImage": false,
+   "priorite": 0,
+   "supports": [
+    3
+   ],
+   "id": 32566
+  },
+  {
+   "arrets": [],
+   "titre": "Montfaucon - voirie",
+   "idEvenement": 3773,
+   "texte": "<div class=\"gk-mivMessage\"><p>La ligne <strong><span class=\"gk-miv-line-picto\" data-num-ligne=\"402\" style=\"display:inline-block;min-width:1.4em;padding:0 .25em;border-radius:.2em;background-color:#E8526B;color:#FFFFFF;font-weight:700;line-height:1.2;text-align:center;\">D402</span></strong> sera déviée (montfaucon - voirie).</p> <p>&#128197; Du lundi 7 au vendredi 11 décembre.</p><div class=\"perturbation-detail\">\n <p>❌ L'arrêt <strong>Bas Village</strong> ne sera pas desservi en direction de Victor Gallois.</p>\n <p>✅ Reportez-vous à <strong>poteau provisoire 3 rue du comte de Montbéliard</strong>.</p>\n</div><p>&#128073; Par où passera mon bus ?<br><a target=\"_blank\" href=\"https://iv.ginko.voyage/infotrafic/?id=1434\"><strong>Voir le plan de la déviation</strong></a></p></div>",
+   "etat": 4,
+   "jingle": 0,
+   "url": "https://www.ginko.voyage/info-trafic/?idevenement=3773",
+   "typeMessage": 0,
+   "lignes": [
+    "402"
+   ],
+   "estImage": false,
+   "priorite": 0,
+   "supports": [
+    3,
+    5
+   ],
+   "id": 35009
+  },
+  {
+   "arrets": [],
+   "titre": "Montfaucon - voirie",
+   "idEvenement": 3773,
+   "texte": "<div class=\"gk-mivMessage\"><p>La ligne <strong><span class=\"gk-miv-line-picto\" data-num-ligne=\"513\" style=\"display:inline-block;min-width:1.4em;padding:0 .25em;border-radius:.2em;background-color:#ed145b;color:#FFFFFF;font-weight:700;line-height:1.2;text-align:center;\">Proxi M</span></strong> sera déviée (montfaucon - voirie).</p> <p>&#128197; Du lundi 7 au vendredi 11 décembre.</p><div class=\"perturbation-detail\">\n <p>&#128992; L'arrêt <strong>Bas Village</strong> sera temporairement déplacé.</p>\n <p>✅ Un poteau provisoire se situera <strong>3 rue du comte de Montbéliard</strong>.</p>\n</div><p>&#128073; Par où passera mon bus ?<br><a target=\"_blank\" href=\"https://iv.ginko.voyage/infotrafic/?id=1434\"><strong>Voir le plan de la déviation</strong></a></p></div>",
+   "etat": 4,
+   "jingle": 0,
+   "url": "https://www.ginko.voyage/info-trafic/?idevenement=3773",
+   "typeMessage": 0,
+   "lignes": [
+    "513"
+   ],
+   "estImage": false,
+   "priorite": 0,
+   "supports": [
+    3,
+    5
+   ],
+   "id": 35011
+  },
+  {
+   "arrets": [],
+   "titre": "Montfaucon - voirie",
+   "idEvenement": 3773,
+   "texte": "<div class=\"gk-mivMessage\"><p>La ligne <strong><span class=\"gk-miv-line-picto\" data-num-ligne=\"417\" style=\"display:inline-block;min-width:1.4em;padding:0 .25em;border-radius:.2em;background-color:#E8526B;color:#FFFFFF;font-weight:700;line-height:1.2;text-align:center;\">D417</span></strong> sera déviée (montfaucon - voirie).</p> <p>&#128197; Du lundi 7 au vendredi 11 décembre.</p><div class=\"perturbation-detail\">\n <p>&#128992; L'arrêt <strong>Bas Village</strong> direction Saône sera temporairement déplacé.</p>\n <p>✅ Un poteau provisoire se situera <strong>3 rue du comte de Montbéliard</strong>.</p>\n</div><p>&#128073; Par où passera mon bus ?<br><a target=\"_blank\" href=\"https://iv.ginko.voyage/infotrafic/?id=1434\"><strong>Voir le plan de la déviation</strong></a></p></div>",
+   "etat": 4,
+   "jingle": 0,
+   "url": "https://www.ginko.voyage/info-trafic/?idevenement=3773",
+   "typeMessage": 0,
+   "lignes": [
+    "417"
+   ],
+   "estImage": false,
+   "priorite": 0,
+   "supports": [
+    3,
+    5
+   ],
+   "id": 35014
+  },
+  {
+   "arrets": [],
+   "titre": "Montfaucon - voirie",
+   "idEvenement": 3773,
+   "texte": "<div class=\"gk-mivMessage\"><p>La ligne <strong><span class=\"gk-miv-line-picto\" data-num-ligne=\"82\" style=\"display:inline-block;min-width:1.4em;padding:0 .25em;border-radius:.2em;background-color:#FFFFFF;color:#009036;font-weight:700;line-height:1.2;text-align:center;\">82</span></strong> sera déviée (montfaucon - voirie).</p> <p>&#128197; Du lundi 7 au vendredi 11 décembre.</p><div class=\"perturbation-detail\">\n <p>❌ L'arrêt <strong>Bas Village</strong> ne sera pas desservi en direction de Besançon - Pôle Chamars.</p>\n <p>✅ Reportez-vous à <strong>poteau provisoire 3 rue du comte de Montbéliard</strong>.</p>\n</div><p>&#128073; Par où passera mon bus ?<br><a target=\"_blank\" href=\"https://iv.ginko.voyage/infotrafic/?id=1434\"><strong>Voir le plan de la déviation</strong></a></p></div>",
+   "etat": 4,
+   "jingle": 0,
+   "url": "https://www.ginko.voyage/info-trafic/?idevenement=3773",
+   "typeMessage": 0,
+   "lignes": [
+    "82"
+   ],
+   "estImage": false,
+   "priorite": 0,
+   "supports": [
+    3,
+    5
+   ],
+   "id": 35016
+  },
+  {
+   "arrets": [],
+   "titre": "Absence conducteurs -  jeudi 3 décembre",
+   "idEvenement": 3770,
+   "texte": "<div class=\"gk-mivMessage\"><p>En raison de l'absence de conducteurs, les lignes <span class=\"gk-miv-line-picto\" data-num-ligne=\"54\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(255, 255, 255); color: rgb(0, 158, 224); font-weight: 700; line-height: 1.2; text-align: center;\">54</span>, Diabolos&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"112\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D112</span>&nbsp; et <span class=\"gk-miv-line-picto\" data-num-ligne=\"403\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D403</span>&nbsp;sont perturbés.</p><p>Les équipes Ginko vous détaillent l'information :</p><p><b>Jeudi 3 décembre</b></p><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"1349\" style=\"width: 1012pt;\">\n <colgroup><col width=\"260\" style=\"mso-width-source:userset;mso-width-alt:9508;width:195pt\">\n <col width=\"149\" style=\"mso-width-source:userset;mso-width-alt:5449;width:112pt\">\n <col width=\"441\" style=\"mso-width-source:userset;mso-width-alt:16128;width:331pt\">\n <col width=\"180\" style=\"mso-width-source:userset;mso-width-alt:6582;width:135pt\">\n <col width=\"139\" style=\"mso-width-source:userset;mso-width-alt:5083;width:104pt\">\n <col width=\"180\" style=\"mso-width-source:userset;mso-width-alt:6582;width:135pt\">\n </colgroup><tbody><tr height=\"40\" style=\"mso-height-source:userset;height:30.0pt\">\n  <td height=\"40\" class=\"xl65\" width=\"260\" style=\"height:30.0pt;width:195pt\">Type\n  ligne</td>\n  <td class=\"xl65\" width=\"149\" style=\"border-left:none;width:112pt\">Ligne</td>\n  <td class=\"xl65\" width=\"441\" style=\"border-left:none;width:331pt\">Destination</td>\n  <td class=\"xl65\" width=\"180\" style=\"border-left:none;width:135pt\">horaires\n  concernés</td>\n  <td class=\"xl65\" width=\"139\" style=\"border-left:none;width:104pt\">impact niveau\n  de service</td>\n  <td class=\"xl65\" width=\"180\" style=\"border-left:none;width:135pt\">nouvel\n  horaire<br>\n    &nbsp;de départ</td>\n </tr>\n <tr><td height=\"40\" class=\"xl66\" style=\"height:30.0pt;border-top:none\">Ligne régulière</td><td class=\"xl67\" width=\"149\" style=\"border-top:none;border-left:none;width:112pt\"><span class=\"gk-miv-line-picto\" data-num-ligne=\"54\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(255, 255, 255); color: rgb(0, 158, 224); font-weight: 700; line-height: 1.2; text-align: center;\">54</span></td><td class=\"xl66\" style=\"border-top:none;border-left:none\">Boussières-Thoraise-Montferrand le Château&nbsp; -&gt; Micropolis</td><td class=\"xl66\" style=\"border-top:none;border-left:none\">Départ de 8h02</td><td class=\"xl66\" style=\"border-top:none;border-left:none\">Retard d'environ 10 mn</td><td class=\"xl68\" width=\"180\" style=\"border-top:none;border-left:none;width:135pt\"><br></td></tr><tr height=\"40\" style=\"mso-height-source:userset;height:30.0pt\">\n  <td height=\"40\" class=\"xl66\" style=\"height:30.0pt;border-top:none\">Diabolo Lycée</td>\n  <td class=\"xl67\" width=\"149\" style=\"border-top:none;border-left:none;width:112pt\"><span class=\"gk-miv-line-picto\" data-num-ligne=\"112\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D112</span></td>\n  <td class=\"xl66\" style=\"border-top:none;border-left:none\">Montferrand-le-Château-le-Château -&gt;Besançon Collège voltaire&nbsp;&nbsp;</td>\n  <td class=\"xl66\" style=\"border-top:none;border-left:none\">Départ de 7h25</td>\n  <td class=\"xl66\" style=\"border-top:none;border-left:none\">Annulé</td>\n  <td class=\"xl68\" width=\"180\" style=\"border-top:none;border-left:none;width:135pt\">Report\n  sur le <span class=\"gk-miv-line-picto\" data-num-ligne=\"109\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D110</span></td>\n </tr><tr><td height=\"40\" class=\"xl66\" style=\"height:30.0pt;border-top:none\">Diabolo lycée</td><td class=\"xl67\" width=\"149\" style=\"border-top:none;border-left:none;width:112pt\"><span class=\"gk-miv-line-picto\" data-num-ligne=\"403\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D403</span></td><td class=\"xl66\" style=\"border-top:none;border-left:none\">Saône &gt; Lycée St Paul</td><td class=\"xl66\" style=\"border-top:none;border-left:none\">Départ de 6h55</td><td class=\"xl66\" style=\"border-top:none;border-left:none\">1 seul départ à 6h55</td><td class=\"xl68\" width=\"180\" style=\"border-top:none;border-left:none;width:135pt\"><br></td></tr></tbody></table><p>Merci pour votre compréhension.</p></div>",
+   "etat": 2,
+   "jingle": 0,
+   "url": "https://www.ginko.voyage/info-trafic/?idevenement=3770",
+   "typeMessage": 0,
+   "lignes": [
+    "112",
+    "403",
+    "54"
+   ],
+   "estImage": false,
+   "priorite": 0,
+   "supports": [
+    3
+   ],
+   "id": 34897
+  },
+  {
+   "arrets": [
+    "LACHENA2"
+   ],
+   "titre": "travaux chemin du Sanatorium",
+   "idEvenement": 3752,
+   "texte": "<div class=\"gk-mivMessage\"><p>La ligne <strong><span class=\"gk-miv-line-picto\" data-num-ligne=\"9\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(242, 148, 0); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">9</span></strong> est perturbée (travaux chemin du Sanatorium).</p> <p>&#128197; Du lundi 30 novembre au mercredi 2 décembre.</p><p>&#128073; Par où passe mon bus ?<br><a target=\"_blank\" href=\"https://iv.ginko.voyage/infotrafic/?id=26108\"><strong>Voir le plan de la déviation</strong></a></p></div>",
+   "etat": 5,
+   "jingle": 0,
+   "url": "https://www.ginko.voyage/info-trafic/?idevenement=3752",
+   "typeMessage": 0,
+   "lignes": [
+    "9"
+   ],
+   "estImage": false,
+   "priorite": 0,
+   "supports": [
+    3
+   ],
+   "id": 34522
+  },
+  {
+   "arrets": [
+    "LACHENA2"
+   ],
+   "titre": "travaux chemin du Sanatorium",
+   "idEvenement": 3752,
+   "texte": "<div class=\"gk-mivMessage\"><p>La ligne <strong><span class=\"gk-miv-line-picto\" data-num-ligne=\"32\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D2</span></strong> est perturbée (travaux chemin du Sanatorium).</p> <p>&#128197; Du lundi 30 novembre au mercredi 2 décembre.</p><p>&#128073; Par où passe mon bus ?<br><a target=\"_blank\" href=\"https://iv.ginko.voyage/infotrafic/?id=26108\"><strong>Voir le plan de la déviation</strong></a></p></div>",
+   "etat": 5,
+   "jingle": 0,
+   "url": "https://www.ginko.voyage/info-trafic/?idevenement=3752",
+   "typeMessage": 0,
+   "lignes": [
+    "32"
+   ],
+   "estImage": false,
+   "priorite": 0,
+   "supports": [
+    3
+   ],
+   "id": 34523
+  },
+  {
+   "arrets": [],
+   "titre": "Travaux rue Elisée Reclus",
+   "idEvenement": 3722,
+   "texte": "<div class=\"gk-mivMessage\"><p>La ligne <strong><span class=\"gk-miv-line-picto\" data-num-ligne=\"12\" style=\"display:inline-block;min-width:1.4em;padding:0 .25em;border-radius:.2em;background-color:#7BC6BC;color:#000000;font-weight:700;line-height:1.2;text-align:center;\">12</span></strong> sera déviée (travaux rue Elisée Reclus).</p> <p>&#128197; Mercredi 9 décembre.</p><p>&#128073; Par où passera mon bus ?<br><a target=\"_blank\" href=\"https://iv.ginko.voyage/infotrafic/?id=26104\"><strong>Voir le plan de la déviation</strong></a></p></div>",
+   "etat": 4,
+   "jingle": 0,
+   "url": "https://www.ginko.voyage/info-trafic/?idevenement=3722",
+   "typeMessage": 0,
+   "lignes": [
+    "12"
+   ],
+   "estImage": false,
+   "priorite": 0,
+   "supports": [
+    3,
+    5
+   ],
+   "id": 33635
+  },
+  {
+   "arrets": [],
+   "titre": "Travaux rue Elisée Reclus",
+   "idEvenement": 3722,
+   "texte": "<div class=\"gk-mivMessage\"><p>La ligne <strong><span class=\"gk-miv-line-picto\" data-num-ligne=\"20\" style=\"display:inline-block;min-width:1.4em;padding:0 .25em;border-radius:.2em;background-color:#5C6970;color:#FFFFFF;font-weight:700;line-height:1.2;text-align:center;\">20</span></strong> sera déviée (travaux rue Elisée Reclus).</p> <p>&#128197; Mercredi 9 décembre.</p><p>&#128073; Par où passera mon bus ?<br><a target=\"_blank\" href=\"https://iv.ginko.voyage/infotrafic/?id=26104\"><strong>Voir le plan de la déviation</strong></a></p></div>",
+   "etat": 4,
+   "jingle": 0,
+   "url": "https://www.ginko.voyage/info-trafic/?idevenement=3722",
+   "typeMessage": 0,
+   "lignes": [
+    "20"
+   ],
+   "estImage": false,
+   "priorite": 0,
+   "supports": [
+    3,
+    5
+   ],
+   "id": 33638
+  },
+  {
+   "arrets": [],
+   "titre": "Adaptation horaires - vendredi 4 décembre",
+   "idEvenement": 3674,
+   "texte": "<div class=\"gk-mivMessage\"><p><b>Vendredi 4 décembre :</b> en raison de l'adaptation des horaires du <b>collège Cartannaz</b> à Pirey, certains départs de Diabolos seront <b>supprimés</b>.</p><p><span bolder;=\"\"></span></p><p>Les équipes Ginko vous détaillent l'information :</p><div class=\"gk-mivMessage\"><span rgb(0,=\"171,=\" 196);=\"\"><div class=\"gk-mivMessage\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"1326\" 995pt;=\"\"><colgroup><col width=\"312\" 234pt;=\"\"><col width=\"225\" 169pt;=\"\"><col width=\"281\" 211pt;=\"\"><col width=\"132\" 99pt;=\"\"><col width=\"376\" 282pt;=\"\"></colgroup><tbody><tr height=\"40\" 30pt;=\"\"><td height=\"40\" class=\"xl67\" width=\"312\" 30pt;=\"width:=\" 234pt;=\"\">Type ligne</td><td class=\"xl67\" width=\"225\" none;=\"width:=\" 169pt;=\"\">Ligne</td><td class=\"xl67\" width=\"281\" none;=\"width:=\" 211pt;=\"\">Destination</td><td class=\"xl67\" width=\"132\" none;=\"width:=\" 99pt;=\"\">Horaire concerné</td><td class=\"xl67\" width=\"376\" none;=\"width:=\" 282pt;=\"\">Description de la modification</td></tr><tr><td height=\"41\" class=\"xl68\" width=\"312\" width:234pt=\"style=border-top:\" none;=\"height:=\" 30.95pt;=\"\">Diabolo collège</td><td class=\"xl68\" width=\"225\" none;=\"border-left:=\" width:=\"169pt;=\"><span class=\"gk-miv-line-picto\" data-num-ligne=\"220\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D220</span>&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"221\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D221</span>&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"222\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D222</span>&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"223\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D223</span>&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"224\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D224</span>&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"225\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D225</span>&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"226\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D226</span></td><td class=\"xl68\" width=\"281\" none;=\"border-left:=\" width:=\"211pt;=\">Collège Cartannaz</td><td class=\"xl68\" width=\"132\" none;=\"border-left:=\" width:=\"99pt;=\">07h45</td><td class=\"xl68\" width=\"376\" none;=\"border-left:=\" width:=\"282pt;=\">Annulé - pas de cours</td></tr><tr><td height=\"41\" class=\"xl68\" width=\"312\" width:234pt=\"style=border-top:\" none;=\"height:=\" 30.95pt;=\"\">Diabolo collège</td><td class=\"xl68\" width=\"225\" none;=\"border-left:=\" width:=\"169pt;=\"><span class=\"gk-miv-line-picto\" data-num-ligne=\"220\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D220</span>&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"221\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D221</span>&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"222\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D222</span>&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"223\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D223</span>&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"224\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D224</span>&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"225\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D225</span>&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"226\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D226</span></td><td class=\"xl68\" width=\"281\" none;=\"border-left:=\" width:=\"211pt;=\">Collège Cartannaz</td><td class=\"xl68\" width=\"132\" none;=\"border-left:=\" width:=\"99pt;=\">16h25</td><td class=\"xl68\" width=\"376\" none;=\"border-left:=\" width:=\"282pt;=\">Annulé - pas de cours</td></tr></tbody></table></div></span></div><div class=\"gk-mivMessage\"><br></div><div class=\"gk-mivMessage\">Merci de votre compréhension.</div><div class=\"gk-mivMessage\"></div></div>",
+   "etat": 2,
+   "jingle": 0,
+   "url": "https://www.ginko.voyage/info-trafic/?idevenement=3674",
+   "typeMessage": 0,
+   "lignes": [
+    "220",
+    "221",
+    "222",
+    "223",
+    "224",
+    "225",
+    "226"
+   ],
+   "estImage": false,
+   "priorite": 0,
+   "supports": [
+    3
+   ],
+   "id": 32636
+  },
+  {
+   "arrets": [],
+   "titre": "Fêtes de fin d'année - du 28/11 au 20/12",
+   "idEvenement": 3737,
+   "texte": "<div class=\"gk-mivMessage\"><p><span style=\"font-weight: bolder;\">Vos achats de Noël avec Ginko ! &#127876;&#127873;</span></p><p><span style=\"font-weight: bolder;\">Ginko renforce ses lignes les samedis et dimanches :&nbsp;</span></p><p><i>&gt;&gt; Du samedi 28 novembre au dimanche 20 décembre</i></p><p>- <span class=\"gk-miv-line-picto\" data-num-ligne=\"4\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(226, 0, 26); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">L4</span> : davantage de bus les <b>samedis </b>et <b>dimanches </b>(de 13h à 20h)</p><p>Les<b> dimanches</b>, le bus de renfort de la ligne <span class=\"gk-miv-line-picto\" data-num-ligne=\"4\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(226, 0, 26); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">L4</span>&nbsp;effectuera son départ à l'arrêt&nbsp;<b>Châteaufarine </b>et son terminus à <b>Chamars </b>à l'arrêt de la ligne&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"9\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(242, 148, 0); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">9</span>&nbsp;direction <b>Velotte</b>.</p><p>- Ligne&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"8\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(0, 57, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">8</span> : davantage de bus les <b>samedis </b>(de 13h à 20h)</p><p><a href=\"https://www.ginko.voyage/fileadmin/user_upload/PDF/Infos_trafic/A4_station_tram_Noel_2025_60_ex.pdf\" target=\"_blank\">Pour consulter l'offre des samedis et dimanches, cliquez-ici</a></p><p>Profitez en pour faire votre shopping et découvrir les animations organisées dans le centre-ville (marché de Noël) et les galeries marchandes.</p></div><span data-teams=\"true\"></span>",
+   "etat": 2,
+   "jingle": 0,
+   "url": "https://www.ginko.voyage/info-trafic/?idevenement=3737",
+   "typeMessage": 0,
+   "lignes": [
+    "4",
+    "8"
+   ],
+   "estImage": false,
+   "priorite": 0,
+   "supports": [
+    3,
+    5
+   ],
+   "id": 34047
+  }
+ ]
+}

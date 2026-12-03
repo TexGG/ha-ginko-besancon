@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Clé d'API Ginko, données erronées du réseau
+    url: https://api.ginko.voyage/
+    about: Les clés et les données viennent de Ginko ; contact ginko.support-ssi@keolis.com.

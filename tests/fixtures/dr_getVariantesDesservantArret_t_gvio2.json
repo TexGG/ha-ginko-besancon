@@ -1,0 +1,24 @@
+{
+ "ok": true,
+ "objets": [
+  {
+   "libellePublic": "Hauts du Chazal <> Gare Viotte",
+   "scolaire": false,
+   "modeTransport": 1,
+   "typologie": 10,
+   "variantes": [
+    {
+     "sensAller": false,
+     "destination": "Hauts du Chazal",
+     "id": "3-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "151",
+   "numLignePublic": "T1",
+   "periurbain": false,
+   "couleurFond": "00abc4"
+  }
+ ]
+}

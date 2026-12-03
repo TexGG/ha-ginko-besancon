@@ -1,0 +1,15 @@
+{
+  "domain": "ginko",
+  "name": "Ginko (Besançon)",
+  "categories": ["vehicles_transport.public_transport"],
+  "codeowners": ["@TexGG"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/TexGG/ha-ginko-besancon",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/TexGG/ha-ginko-besancon/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "1.0.0"
+}

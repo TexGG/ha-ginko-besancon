@@ -1,0 +1,16 @@
+name: Proposer une amélioration
+description: Une idée pour rendre l'intégration plus utile.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Besoin
+      description: Ce que vous aimeriez pouvoir faire, et pourquoi.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposition
+      description: Comment cela pourrait fonctionner (facultatif).

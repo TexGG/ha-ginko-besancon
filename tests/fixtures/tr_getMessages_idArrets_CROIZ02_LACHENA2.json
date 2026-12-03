@@ -1,0 +1,77 @@
+{
+ "ok": true,
+ "objets": [
+  {
+   "arrets": [
+    "CROIZ02",
+    "DOLTO02",
+    "PIEMONT2",
+    "UFRSANT1",
+    "VOLTAIR2",
+    "CROIZ01",
+    "DOLTO01",
+    "PIEMONT1",
+    "UFRSANT2",
+    "VOLTAIR1"
+   ],
+   "titre": "Travaux Rue  Pierre LEPINE",
+   "idEvenement": 3698,
+   "texte": "<div class=\"gk-mivMessage\"><p>La ligne <strong><span class=\"gk-miv-line-picto\" data-num-ligne=\"110\" style=\"display:inline-block;min-width:1.4em;padding:0 .25em;border-radius:.2em;background-color:#1E191A;color:#FFF100;font-weight:700;line-height:1.2;text-align:center;\">Plan B</span></strong> est déviée (travaux Rue  Pierre LEPINE).</p> <p>&#128197; Du lundi 6 janvier au jeudi 30 septembre.</p><p>&#128073; Par où passe mon bus ?<br><a target=\"_blank\" href=\"https://iv.ginko.voyage/infotrafic/?id=25041\"><strong>Voir le plan de la déviation</strong></a></p></div>",
+   "etat": 5,
+   "jingle": 0,
+   "url": "https://www.ginko.voyage/info-trafic/?idevenement=3698",
+   "typeMessage": 0,
+   "lignes": [
+    "110"
+   ],
+   "estImage": false,
+   "priorite": 0,
+   "supports": [
+    3
+   ],
+   "id": 33175
+  },
+  {
+   "arrets": [
+    "LACHENA2"
+   ],
+   "titre": "travaux chemin du Sanatorium",
+   "idEvenement": 3752,
+   "texte": "<div class=\"gk-mivMessage\"><p>La ligne <strong><span class=\"gk-miv-line-picto\" data-num-ligne=\"9\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(242, 148, 0); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">9</span></strong> est perturbée (travaux chemin du Sanatorium).</p> <p>&#128197; Du lundi 30 novembre au mercredi 2 décembre.</p><p>&#128073; Par où passe mon bus ?<br><a target=\"_blank\" href=\"https://iv.ginko.voyage/infotrafic/?id=26108\"><strong>Voir le plan de la déviation</strong></a></p></div>",
+   "etat": 5,
+   "jingle": 0,
+   "url": "https://www.ginko.voyage/info-trafic/?idevenement=3752",
+   "typeMessage": 0,
+   "lignes": [
+    "9"
+   ],
+   "estImage": false,
+   "priorite": 0,
+   "supports": [
+    3
+   ],
+   "id": 34522
+  },
+  {
+   "arrets": [
+    "LACHENA2"
+   ],
+   "titre": "travaux chemin du Sanatorium",
+   "idEvenement": 3752,
+   "texte": "<div class=\"gk-mivMessage\"><p>La ligne <strong><span class=\"gk-miv-line-picto\" data-num-ligne=\"32\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D2</span></strong> est perturbée (travaux chemin du Sanatorium).</p> <p>&#128197; Du lundi 30 novembre au mercredi 2 décembre.</p><p>&#128073; Par où passe mon bus ?<br><a target=\"_blank\" href=\"https://iv.ginko.voyage/infotrafic/?id=26108\"><strong>Voir le plan de la déviation</strong></a></p></div>",
+   "etat": 5,
+   "jingle": 0,
+   "url": "https://www.ginko.voyage/info-trafic/?idevenement=3752",
+   "typeMessage": 0,
+   "lignes": [
+    "32"
+   ],
+   "estImage": false,
+   "priorite": 0,
+   "supports": [
+    3
+   ],
+   "id": 34523
+  }
+ ]
+}

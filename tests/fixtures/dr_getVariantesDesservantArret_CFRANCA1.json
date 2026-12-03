@@ -1,0 +1,24 @@
+{
+ "ok": true,
+ "objets": [
+  {
+   "libellePublic": "Centre-ville - Battant  <> Espace Valentin",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 30,
+   "variantes": [
+    {
+     "sensAller": false,
+     "destination": "Espace Valentin",
+     "id": "70-0",
+     "precisionDestination": "par Gare Viotte"
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "8",
+   "numLignePublic": "8",
+   "periurbain": false,
+   "couleurFond": "00396B"
+  }
+ ]
+}

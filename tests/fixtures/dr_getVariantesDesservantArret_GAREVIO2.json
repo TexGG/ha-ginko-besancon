@@ -1,0 +1,112 @@
+{
+ "ok": true,
+ "objets": [
+  {
+   "libellePublic": "Hauts du Chazal <> Chalezeule",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 30,
+   "variantes": [
+    {
+     "sensAller": false,
+     "destination": "Chamars",
+     "id": "53-49",
+     "precisionDestination": "par Gare Viotte"
+    },
+    {
+     "sensAller": false,
+     "destination": "Hauts du Chazal",
+     "id": "53-62",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFF100",
+   "id": "110",
+   "numLignePublic": "Plan B",
+   "periurbain": false,
+   "couleurFond": "1E191A"
+  },
+  {
+   "libellePublic": "PÃ´le Temis <> Centre-ville - 8 Septembre",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 20,
+   "variantes": [
+    {
+     "sensAller": false,
+     "destination": "PÃ´le Temis",
+     "id": "215-14",
+     "precisionDestination": "par Gare Viotte et Campus"
+    },
+    {
+     "sensAller": false,
+     "destination": "Campus  Crous UniversitÃ©",
+     "id": "215-8",
+     "precisionDestination": "par Gare Viotte"
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "3",
+   "numLignePublic": "L3",
+   "periurbain": false,
+   "couleurFond": "006AB3"
+  },
+  {
+   "libellePublic": "St Claude <> Bregille",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 20,
+   "variantes": [
+    {
+     "sensAller": false,
+     "destination": "St Claude",
+     "id": "178-1",
+     "precisionDestination": "par RÃ©publique et Gare Viotte"
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "5",
+   "numLignePublic": "L5",
+   "periurbain": false,
+   "couleurFond": "1FA22E"
+  },
+  {
+   "libellePublic": "Chalezeule > CHU J.Minjoz",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 70,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "CHU Minjoz",
+     "id": "175-0",
+     "precisionDestination": "par Centre-ville - Granvelle"
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "98",
+   "numLignePublic": "Ginko HÃ´pital",
+   "periurbain": true,
+   "couleurFond": "006AB3"
+  },
+  {
+   "libellePublic": "LycÃ©e P.A PÃ¢ris <> Gare Viotte",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Founottes",
+     "id": "116-1",
+     "precisionDestination": "par LycÃ©e Ledoux"
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "35",
+   "numLignePublic": "D5",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  }
+ ]
+}

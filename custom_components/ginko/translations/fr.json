@@ -1,0 +1,78 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Clé d'API Ginko",
+        "description": "Saisissez votre clé d'API Ginko. Une clé temporaire valable 24 h peut être générée sur https://api.ginko.voyage/.",
+        "data": { "api_key": "Clé d'API" }
+      },
+      "stops": {
+        "title": "Arrêts",
+        "description": "Choisissez un ou plusieurs noms d'arrêt. L'étape suivante affiche chaque arrêt physique (un par sens, bus ou tram) avec ses lignes et directions.",
+        "data": { "names": "Noms d'arrêt" }
+      },
+      "quays": {
+        "title": "Directions",
+        "description": "Cochez les arrêts physiques à suivre. Chacun ne dessert qu'un sens ; « (arrivée) » signale le quai d'arrivée d'un terminus.",
+        "data": {
+          "stops": "Arrêts physiques",
+          "nb_departures": "Nombre de passages par ligne"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Clé d'API Ginko expirée",
+        "description": "La clé d'API Ginko est invalide ou expirée. Saisissez une nouvelle clé ; les arrêts et les entités sont conservés.",
+        "data": { "api_key": "Clé d'API" }
+      },
+      "reconfigure": {
+        "title": "Remplacer la clé d'API Ginko",
+        "description": "Saisissez la nouvelle clé d'API ; les arrêts et les entités sont conservés.",
+        "data": { "api_key": "Clé d'API" }
+      }
+    },
+    "error": {
+      "invalid_auth": "Clé d'API invalide ou expirée.",
+      "cannot_connect": "Impossible de joindre l'API Ginko.",
+      "invalid_stops": "Sélectionnez au moins un arrêt valide.",
+      "unknown": "Erreur inattendue."
+    },
+    "abort": {
+      "single_instance_allowed": "Ginko est déjà configuré.",
+      "reauth_successful": "Clé d'API mise à jour.",
+      "reconfigure_successful": "Clé d'API mise à jour."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options Ginko",
+        "description": "Noms d'arrêt à suivre ; l'étape suivante affiche leurs arrêts physiques et leurs directions.",
+        "data": {
+          "names": "Noms d'arrêt",
+          "nb_departures": "Nombre de passages par ligne",
+          "scan_interval": "Intervalle de rafraîchissement"
+        }
+      },
+      "quays": {
+        "title": "Directions",
+        "description": "Cochez les arrêts physiques à suivre. Chacun ne dessert qu'un sens ; « (arrivée) » signale le quai d'arrivée d'un terminus.",
+        "data": { "stops": "Arrêts physiques" }
+      }
+    },
+    "error": {
+      "invalid_stops": "Sélectionnez au moins un arrêt valide."
+    },
+    "abort": {
+      "invalid_auth": "Clé d'API invalide ou expirée : remplacez-la d'abord (Reconfigurer).",
+      "cannot_connect": "Impossible de joindre l'API Ginko.",
+      "unknown": "Erreur inattendue."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "departure": { "name": "{line} → {destination}" },
+      "departure_rank": { "name": "{line} → {destination} ({rank}e passage)" },
+      "traffic": { "name": "Infos trafic" }
+    }
+  }
+}

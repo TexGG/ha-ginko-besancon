@@ -1,0 +1,116 @@
+{
+ "ok": true,
+ "objets": [
+  {
+   "arrets": [
+    "MISERE07"
+   ],
+   "titre": "Miserey - DEA",
+   "idEvenement": 3777,
+   "texte": "<div class=\"gk-mivMessage\"><p>La ligne <strong><span class=\"gk-miv-line-picto\" data-num-ligne=\"66\" style=\"display:inline-block;min-width:1.4em;padding:0 .25em;border-radius:.2em;background-color:#FFFFFF;color:#EE7B00;font-weight:700;line-height:1.2;text-align:center;\">66</span></strong> est déviée (miserey - DEA).</p> <p>&#128197; Du mardi 1 à 16h00 au mercredi 9 décembre à la fin du service.</p><div class=\"perturbation-detail\">\n <p>&#128992; L'arrêt <strong>Grande Charrière</strong> est temporairement déplacé.</p>\n <p>✅ Un poteau provisoire se situe <strong>13 rue des mirabelles</strong> pour la direction Besançon - Pôle Temis et <strong>14 rue de la grande charrière</strong> pour la direction Les Auxons - Village.</p>\n</div><p>&#128073; Par où passe mon bus ?<br><a target=\"_blank\" href=\"https://iv.ginko.voyage/infotrafic/?id=1435\"><strong>Voir le plan de la déviation</strong></a></p></div>",
+   "etat": 5,
+   "jingle": 0,
+   "url": "https://www.ginko.voyage/info-trafic/?idevenement=3777",
+   "typeMessage": 0,
+   "lignes": [
+    "66"
+   ],
+   "estImage": false,
+   "priorite": 0,
+   "supports": [
+    3
+   ],
+   "id": 35092
+  },
+  {
+   "arrets": [
+    "MISERE07",
+    "MISERE08"
+   ],
+   "titre": "Miserey - DEA",
+   "idEvenement": 3777,
+   "texte": "<div class=\"gk-mivMessage\"><p>La ligne <strong><span class=\"gk-miv-line-picto\" data-num-ligne=\"212\" style=\"display:inline-block;min-width:1.4em;padding:0 .25em;border-radius:.2em;background-color:#E8526B;color:#FFFFFF;font-weight:700;line-height:1.2;text-align:center;\">D212</span></strong> est déviée (miserey - DEA).</p> <p>&#128197; Du mardi 1 à 16h00 au mercredi 9 décembre à la fin du service.</p><div class=\"perturbation-detail\">\n <p>&#128992; L'arrêt <strong>Grande Charrière</strong> est temporairement déplacé.</p>\n <p>✅ Un poteau provisoire se situe <strong>13 rue des mirabelles</strong> pour la direction Besançon, <strong>14 rue de la grande charrière</strong> pour la direction Miserey.</p>\n</div><p>&#128073; Par où passe mon bus ?<br><a target=\"_blank\" href=\"https://iv.ginko.voyage/infotrafic/?id=1435\"><strong>Voir le plan de la déviation</strong></a></p></div>",
+   "etat": 5,
+   "jingle": 0,
+   "url": "https://www.ginko.voyage/info-trafic/?idevenement=3777",
+   "typeMessage": 0,
+   "lignes": [
+    "212"
+   ],
+   "estImage": false,
+   "priorite": 0,
+   "supports": [
+    3
+   ],
+   "id": 35093
+  },
+  {
+   "arrets": [
+    "MISERE07",
+    "MISERE08"
+   ],
+   "titre": "Miserey - DEA",
+   "idEvenement": 3777,
+   "texte": "<div class=\"gk-mivMessage\"><p>La ligne <strong><span class=\"gk-miv-line-picto\" data-num-ligne=\"224\" style=\"display:inline-block;min-width:1.4em;padding:0 .25em;border-radius:.2em;background-color:#E8526B;color:#FFFFFF;font-weight:700;line-height:1.2;text-align:center;\">D224</span></strong> est déviée (miserey - DEA).</p> <p>&#128197; Du mardi 1 à 16h00 au mercredi 9 décembre à la fin du service.</p><div class=\"perturbation-detail\">\n <p>&#128992; L'arrêt <strong>Grande Charrière</strong> est temporairement déplacé.</p>\n <p>✅ Un poteau provisoire se situe <strong>13 rue des mirabelles</strong> pour la direction Pirey et <strong>14 rue de la grande charrière</strong> pour la direction Geneuille.</p>\n</div><p>&#128073; Par où passe mon bus ?<br><a target=\"_blank\" href=\"https://iv.ginko.voyage/infotrafic/?id=1435\"><strong>Voir le plan de la déviation</strong></a></p></div>",
+   "etat": 5,
+   "jingle": 0,
+   "url": "https://www.ginko.voyage/info-trafic/?idevenement=3777",
+   "typeMessage": 0,
+   "lignes": [
+    "224"
+   ],
+   "estImage": false,
+   "priorite": 0,
+   "supports": [
+    3
+   ],
+   "id": 35094
+  },
+  {
+   "arrets": [
+    "MISERE07"
+   ],
+   "titre": "Miserey - DEA",
+   "idEvenement": 3777,
+   "texte": "<div class=\"gk-mivMessage\"><p>La ligne <strong><span class=\"gk-miv-line-picto\" data-num-ligne=\"521\" style=\"display:inline-block;min-width:1.4em;padding:0 .25em;border-radius:.2em;background-color:#ed145b;color:#FFFFFF;font-weight:700;line-height:1.2;text-align:center;\">Proxi TGV 1</span></strong> est déviée (miserey - DEA).</p> <p>&#128197; Du mardi 1 à 16h00 au mercredi 9 décembre à la fin du service.</p><div class=\"perturbation-detail\">\n <p>❌ L'arrêt <strong>Grande Charrière</strong> n'est pas desservi en direction de Besançon.</p>\n <p>✅ Reportez-vous à <strong>poteau provisoire 13 rue des mirabelles</strong>.</p>\n</div><p>&#128073; Par où passe mon bus ?<br><a target=\"_blank\" href=\"https://iv.ginko.voyage/infotrafic/?id=1435\"><strong>Voir le plan de la déviation</strong></a></p></div>",
+   "etat": 5,
+   "jingle": 0,
+   "url": "https://www.ginko.voyage/info-trafic/?idevenement=3777",
+   "typeMessage": 0,
+   "lignes": [
+    "521"
+   ],
+   "estImage": false,
+   "priorite": 0,
+   "supports": [
+    3
+   ],
+   "id": 35095
+  },
+  {
+   "arrets": [],
+   "titre": "Adaptation horaires - vendredi 4 décembre",
+   "idEvenement": 3674,
+   "texte": "<div class=\"gk-mivMessage\"><p><b>Vendredi 4 décembre :</b> en raison de l'adaptation des horaires du <b>collège Cartannaz</b> à Pirey, certains départs de Diabolos seront <b>supprimés</b>.</p><p><span bolder;=\"\"></span></p><p>Les équipes Ginko vous détaillent l'information :</p><div class=\"gk-mivMessage\"><span rgb(0,=\"171,=\" 196);=\"\"><div class=\"gk-mivMessage\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"1326\" 995pt;=\"\"><colgroup><col width=\"312\" 234pt;=\"\"><col width=\"225\" 169pt;=\"\"><col width=\"281\" 211pt;=\"\"><col width=\"132\" 99pt;=\"\"><col width=\"376\" 282pt;=\"\"></colgroup><tbody><tr height=\"40\" 30pt;=\"\"><td height=\"40\" class=\"xl67\" width=\"312\" 30pt;=\"width:=\" 234pt;=\"\">Type ligne</td><td class=\"xl67\" width=\"225\" none;=\"width:=\" 169pt;=\"\">Ligne</td><td class=\"xl67\" width=\"281\" none;=\"width:=\" 211pt;=\"\">Destination</td><td class=\"xl67\" width=\"132\" none;=\"width:=\" 99pt;=\"\">Horaire concerné</td><td class=\"xl67\" width=\"376\" none;=\"width:=\" 282pt;=\"\">Description de la modification</td></tr><tr><td height=\"41\" class=\"xl68\" width=\"312\" width:234pt=\"style=border-top:\" none;=\"height:=\" 30.95pt;=\"\">Diabolo collège</td><td class=\"xl68\" width=\"225\" none;=\"border-left:=\" width:=\"169pt;=\"><span class=\"gk-miv-line-picto\" data-num-ligne=\"220\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D220</span>&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"221\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D221</span>&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"222\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D222</span>&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"223\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D223</span>&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"224\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D224</span>&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"225\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D225</span>&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"226\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D226</span></td><td class=\"xl68\" width=\"281\" none;=\"border-left:=\" width:=\"211pt;=\">Collège Cartannaz</td><td class=\"xl68\" width=\"132\" none;=\"border-left:=\" width:=\"99pt;=\">07h45</td><td class=\"xl68\" width=\"376\" none;=\"border-left:=\" width:=\"282pt;=\">Annulé - pas de cours</td></tr><tr><td height=\"41\" class=\"xl68\" width=\"312\" width:234pt=\"style=border-top:\" none;=\"height:=\" 30.95pt;=\"\">Diabolo collège</td><td class=\"xl68\" width=\"225\" none;=\"border-left:=\" width:=\"169pt;=\"><span class=\"gk-miv-line-picto\" data-num-ligne=\"220\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D220</span>&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"221\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D221</span>&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"222\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D222</span>&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"223\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D223</span>&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"224\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D224</span>&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"225\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D225</span>&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"226\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(232, 82, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">D226</span></td><td class=\"xl68\" width=\"281\" none;=\"border-left:=\" width:=\"211pt;=\">Collège Cartannaz</td><td class=\"xl68\" width=\"132\" none;=\"border-left:=\" width:=\"99pt;=\">16h25</td><td class=\"xl68\" width=\"376\" none;=\"border-left:=\" width:=\"282pt;=\">Annulé - pas de cours</td></tr></tbody></table></div></span></div><div class=\"gk-mivMessage\"><br></div><div class=\"gk-mivMessage\">Merci de votre compréhension.</div><div class=\"gk-mivMessage\"></div></div>",
+   "etat": 2,
+   "jingle": 0,
+   "url": "https://www.ginko.voyage/info-trafic/?idevenement=3674",
+   "typeMessage": 0,
+   "lignes": [
+    "220",
+    "221",
+    "222",
+    "223",
+    "224",
+    "225",
+    "226"
+   ],
+   "estImage": false,
+   "priorite": 0,
+   "supports": [
+    3
+   ],
+   "id": 32636
+  }
+ ]
+}

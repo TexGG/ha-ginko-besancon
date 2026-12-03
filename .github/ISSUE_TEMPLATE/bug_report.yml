@@ -1,0 +1,50 @@
+name: Signaler un problème
+description: Quelque chose ne fonctionne pas comme prévu.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de prendre le temps de signaler un problème.
+        **Ne collez jamais votre clé d'API** (ni dans le texte, ni dans les journaux, ni dans les diagnostics modifiés à la main).
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Ce qui se passe, et ce que vous attendiez.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Étapes pour reproduire
+      placeholder: |
+        1. …
+        2. …
+  - type: input
+    id: stop
+    attributes:
+      label: Arrêt(s) concerné(s)
+      description: Identifiant affiché dans la configuration, par exemple `t_gvio2`.
+  - type: input
+    id: version
+    attributes:
+      label: Version de l'intégration
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: ha_version
+    attributes:
+      label: Version de Home Assistant
+      placeholder: "2026.11.3"
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics et journaux
+      description: |
+        Diagnostics : Paramètres → Appareils et services → Ginko → ⋮ → Télécharger les diagnostics (la clé y est masquée).
+        Journaux : activez `custom_components.ginko: debug` dans `logger`.
+      render: text

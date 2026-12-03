@@ -1,0 +1,46 @@
+{
+ "ok": true,
+ "objets": [
+  {
+   "arrets": [],
+   "titre": "Travaux rue Elisée Reclus",
+   "idEvenement": 3722,
+   "texte": "<div class=\"gk-mivMessage\"><p>La ligne <strong><span class=\"gk-miv-line-picto\" data-num-ligne=\"12\" style=\"display:inline-block;min-width:1.4em;padding:0 .25em;border-radius:.2em;background-color:#7BC6BC;color:#000000;font-weight:700;line-height:1.2;text-align:center;\">12</span></strong> sera déviée (travaux rue Elisée Reclus).</p> <p>&#128197; Mercredi 9 décembre.</p><p>&#128073; Par où passera mon bus ?<br><a target=\"_blank\" href=\"https://iv.ginko.voyage/infotrafic/?id=26104\"><strong>Voir le plan de la déviation</strong></a></p></div>",
+   "etat": 4,
+   "jingle": 0,
+   "url": "https://www.ginko.voyage/info-trafic/?idevenement=3722",
+   "typeMessage": 0,
+   "lignes": [
+    "12"
+   ],
+   "estImage": false,
+   "priorite": 0,
+   "supports": [
+    3,
+    5
+   ],
+   "id": 33635
+  },
+  {
+   "arrets": [],
+   "titre": "Fêtes de fin d'année - du 28/11 au 20/12",
+   "idEvenement": 3737,
+   "texte": "<div class=\"gk-mivMessage\"><p><span style=\"font-weight: bolder;\">Vos achats de Noël avec Ginko ! &#127876;&#127873;</span></p><p><span style=\"font-weight: bolder;\">Ginko renforce ses lignes les samedis et dimanches :&nbsp;</span></p><p><i>&gt;&gt; Du samedi 28 novembre au dimanche 20 décembre</i></p><p>- <span class=\"gk-miv-line-picto\" data-num-ligne=\"4\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(226, 0, 26); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">L4</span> : davantage de bus les <b>samedis </b>et <b>dimanches </b>(de 13h à 20h)</p><p>Les<b> dimanches</b>, le bus de renfort de la ligne <span class=\"gk-miv-line-picto\" data-num-ligne=\"4\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(226, 0, 26); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">L4</span>&nbsp;effectuera son départ à l'arrêt&nbsp;<b>Châteaufarine </b>et son terminus à <b>Chamars </b>à l'arrêt de la ligne&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"9\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(242, 148, 0); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">9</span>&nbsp;direction <b>Velotte</b>.</p><p>- Ligne&nbsp;<span class=\"gk-miv-line-picto\" data-num-ligne=\"8\" contenteditable=\"false\" style=\"display: inline-block; min-width: 1.4em; padding: 0px 0.25em; border-radius: 0.2em; background-color: rgb(0, 57, 107); color: rgb(255, 255, 255); font-weight: 700; line-height: 1.2; text-align: center;\">8</span> : davantage de bus les <b>samedis </b>(de 13h à 20h)</p><p><a href=\"https://www.ginko.voyage/fileadmin/user_upload/PDF/Infos_trafic/A4_station_tram_Noel_2025_60_ex.pdf\" target=\"_blank\">Pour consulter l'offre des samedis et dimanches, cliquez-ici</a></p><p>Profitez en pour faire votre shopping et découvrir les animations organisées dans le centre-ville (marché de Noël) et les galeries marchandes.</p></div><span data-teams=\"true\"></span>",
+   "etat": 2,
+   "jingle": 0,
+   "url": "https://www.ginko.voyage/info-trafic/?idevenement=3737",
+   "typeMessage": 0,
+   "lignes": [
+    "4",
+    "8"
+   ],
+   "estImage": false,
+   "priorite": 0,
+   "supports": [
+    3,
+    5
+   ],
+   "id": 34047
+  }
+ ]
+}

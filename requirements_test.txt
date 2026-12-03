@@ -1,0 +1,5 @@
+# Test and lint dependencies (CI and local development, Linux/macOS/WSL).
+# The pytest plugin pins the matching Home Assistant version.
+pytest-homeassistant-custom-component==0.13.375
+ruff
+mypy

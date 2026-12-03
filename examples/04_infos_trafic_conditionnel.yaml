@@ -1,0 +1,20 @@
+# Bloc infos trafic : affiché seulement quand l'arrêt a au moins une
+# perturbation (capteur « Infos trafic » > 0). Remplacez l'entity_id (deux
+# fois) par celui de votre arrêt ; dupliquez la carte pour d'autres arrêts,
+# par exemple dans une carte « vertical-stack ».
+type: conditional
+conditions:
+  - condition: numeric_state
+    entity: sensor.henri_baigue_infos_trafic
+    above: 0
+card:
+  type: markdown
+  title: Infos trafic
+  content: |-
+    {%- set icones = {6: '⛔', 5: '⚠️', 4: '🕒', 2: 'ℹ️'} -%}
+    {%- for p in state_attr('sensor.henri_baigue_infos_trafic', 'perturbations') or [] %}
+    {{ icones.get(p.etat, 'ℹ️') }} **{{ p.titre }}** (ligne{{ 's' if p.lignes | count > 1 }} {{ p.lignes | join(', ') }})
+
+    {{ p.message | replace('\n', ' — ') | truncate(280) }}
+    {%- if p.url %} [En savoir plus]({{ p.url }}){% endif %}
+    {% endfor -%}

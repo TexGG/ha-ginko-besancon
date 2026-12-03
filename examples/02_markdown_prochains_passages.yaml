@@ -1,0 +1,33 @@
+# Carte Markdown : tous les arrêts Ginko, chaque ligne avec ses prochains
+# passages (« 3 min · 12 min · 25 min »). Aucun entity_id à adapter : la carte
+# trouve elle-même les capteurs de l'intégration.
+# Un astérisque signale un horaire théorique (véhicule non localisé).
+# Pour un seul arrêt, ajoutez après « selectattr('attributes.rang', 'eq', 1) » :
+#   | selectattr('attributes.arret_id', 'eq', 'HBAIGUE1')
+type: markdown
+title: Prochains passages
+content: |-
+  {%- macro passages(s) -%}
+    {%- set ns = namespace(t=[]) -%}
+    {%- for p in s.attributes.passages -%}
+      {%- if p.heure_estimee -%}
+        {%- set m = ((as_datetime(p.heure_estimee) - now()).total_seconds() / 60) | round | int -%}
+        {%- set txt = '< 1 min' if m < 1 else (m ~ ' min' if m < 60 else as_timestamp(p.heure_estimee) | timestamp_custom('%H:%M')) -%}
+      {%- else -%}
+        {%- set txt = p.texte -%}
+      {%- endif -%}
+      {%- set ns.t = ns.t + [txt ~ ('' if p.temps_reel else '*')] -%}
+    {%- endfor -%}
+    {{- ns.t | join(' · ') if ns.t else 'aucun passage' -}}
+  {%- endmacro -%}
+  {%- set departs = expand(integration_entities('ginko'))
+       | selectattr('attributes.rang', 'defined')
+       | selectattr('attributes.rang', 'eq', 1) | list -%}
+  {%- for arret, lignes in departs | groupby('attributes.arret') %}
+  **🚏 {{ arret }}**
+  {% for s in lignes | sort(attribute='attributes.ligne') %}
+  - **{{ s.attributes.ligne }}** → {{ s.attributes.direction }} : {{ passages(s) }}
+  {%- endfor %}
+
+  {% endfor -%}
+  <sub>* horaire théorique · Données Ginko / Grand Besançon Métropole (ODbL)</sub>

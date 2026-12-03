@@ -1,0 +1,4108 @@
+{
+ "ok": true,
+ "objets": [
+  {
+   "libellePublic": "Hauts du Chazal <> Gare Viotte",
+   "scolaire": false,
+   "modeTransport": 1,
+   "typologie": 10,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Gare Viotte",
+     "id": "3-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Hauts du Chazal",
+     "id": "3-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "151",
+   "numLignePublic": "T1",
+   "periurbain": false,
+   "couleurFond": "00abc4"
+  },
+  {
+   "libellePublic": "Brulard <> Chalezeule",
+   "scolaire": false,
+   "modeTransport": 1,
+   "typologie": 10,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Chalezeule",
+     "id": "3-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": true,
+     "destination": "Chalezeule",
+     "id": "3-10",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Brulard",
+     "id": "3-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Hauts du Chazal",
+     "id": "3-11",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "152",
+   "numLignePublic": "T2",
+   "periurbain": false,
+   "couleurFond": "b7007a"
+  },
+  {
+   "libellePublic": "Hauts du Chazal <> Chalezeule",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 30,
+   "variantes": [
+    {
+     "sensAller": false,
+     "destination": "Chamars",
+     "id": "53-49",
+     "precisionDestination": "par Gare Viotte"
+    },
+    {
+     "sensAller": true,
+     "destination": "Chalezeule",
+     "id": "53-52",
+     "precisionDestination": "par Gare Viotte"
+    },
+    {
+     "sensAller": true,
+     "destination": "Chalezeule",
+     "id": "53-61",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Hauts du Chazal",
+     "id": "53-62",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFF100",
+   "id": "110",
+   "numLignePublic": "Plan B",
+   "periurbain": false,
+   "couleurFond": "1E191A"
+  },
+  {
+   "libellePublic": "Pôle Temis <> Centre-ville - 8 Septembre",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 20,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Centre-ville - 8 Septembre",
+     "id": "215-10",
+     "precisionDestination": "par Campus et Gare Viotte"
+    },
+    {
+     "sensAller": false,
+     "destination": "Pôle Temis",
+     "id": "215-14",
+     "precisionDestination": "par Gare Viotte et Campus"
+    },
+    {
+     "sensAller": false,
+     "destination": "Campus  Crous Université",
+     "id": "215-8",
+     "precisionDestination": "par Gare Viotte"
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "3",
+   "numLignePublic": "L3",
+   "periurbain": false,
+   "couleurFond": "006AB3"
+  },
+  {
+   "libellePublic": "Châteaufarine <> Pôle Orchamps",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 20,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Pôle Orchamps",
+     "id": "177-2",
+     "precisionDestination": "par Centre-ville - Granvelle"
+    },
+    {
+     "sensAller": true,
+     "destination": "Pôle Orchamps",
+     "id": "177-6",
+     "precisionDestination": "par Centre-ville - Granvelle"
+    },
+    {
+     "sensAller": false,
+     "destination": "Châteaufarine",
+     "id": "177-0",
+     "precisionDestination": "par Centre-ville - 8 Septembre"
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "4",
+   "numLignePublic": "L4",
+   "periurbain": false,
+   "couleurFond": "E2001A"
+  },
+  {
+   "libellePublic": "St Claude <> Bregille",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 20,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Bregille",
+     "id": "178-4",
+     "precisionDestination": "par Gare Viotte et République"
+    },
+    {
+     "sensAller": false,
+     "destination": "St Claude",
+     "id": "178-1",
+     "precisionDestination": "par République et Gare Viotte"
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "5",
+   "numLignePublic": "L5",
+   "periurbain": false,
+   "couleurFond": "1FA22E"
+  },
+  {
+   "libellePublic": "Founottes <> Pôle Temis <> Pôle Orchamps",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 20,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Pôle Orchamps",
+     "id": "250-3",
+     "precisionDestination": "par Centre-ville - Granvelle"
+    },
+    {
+     "sensAller": true,
+     "destination": "Pôle Orchamps",
+     "id": "250-1",
+     "precisionDestination": "par Centre-ville - Granvelle"
+    },
+    {
+     "sensAller": false,
+     "destination": "Founottes",
+     "id": "250-5",
+     "precisionDestination": "par Centre-ville - 8 Septembre"
+    }
+   ],
+   "couleurTexte": "000000",
+   "id": "6",
+   "numLignePublic": "L6",
+   "periurbain": false,
+   "couleurFond": "FFE500"
+  },
+  {
+   "libellePublic": "Hauts du Chazal <> Palente Espace Industriel",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 30,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Palente Espace Industriel",
+     "id": "126-5",
+     "precisionDestination": "par Campus"
+    },
+    {
+     "sensAller": false,
+     "destination": "Hauts du Chazal",
+     "id": "126-4",
+     "precisionDestination": "par Campus"
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "7",
+   "numLignePublic": "7",
+   "periurbain": false,
+   "couleurFond": "A74C21"
+  },
+  {
+   "libellePublic": "Centre-ville - Battant  <> Espace Valentin",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 30,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Centre-ville - Battant",
+     "id": "70-2",
+     "precisionDestination": "par Gare Viotte"
+    },
+    {
+     "sensAller": false,
+     "destination": "Espace Valentin",
+     "id": "70-0",
+     "precisionDestination": "par Gare Viotte"
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "8",
+   "numLignePublic": "8",
+   "periurbain": false,
+   "couleurFond": "00396B"
+  },
+  {
+   "libellePublic": "Tilleroyes <> Velotte",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 30,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Velotte",
+     "id": "28-1",
+     "precisionDestination": "par Chamars"
+    },
+    {
+     "sensAller": false,
+     "destination": "Tilleroyes",
+     "id": "28-0",
+     "precisionDestination": "par Chamars"
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "9",
+   "numLignePublic": "9",
+   "periurbain": false,
+   "couleurFond": "F29400"
+  },
+  {
+   "libellePublic": "CHU Minjoz <> Chaffanjon",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 30,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Chaffanjon",
+     "id": "97-2",
+     "precisionDestination": "par Centre-ville - Granvelle"
+    },
+    {
+     "sensAller": false,
+     "destination": "CHU Minjoz",
+     "id": "97-3",
+     "precisionDestination": "par Centre-ville - Granvelle"
+    }
+   ],
+   "couleurTexte": "000000",
+   "id": "10",
+   "numLignePublic": "10",
+   "periurbain": false,
+   "couleurFond": "CECB00"
+  },
+  {
+   "libellePublic": "Rivotte <> Combe Saragosse",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 30,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Rivotte",
+     "id": "77-1",
+     "precisionDestination": "par Orchamps et République"
+    },
+    {
+     "sensAller": false,
+     "destination": "Combe Saragosse",
+     "id": "77-0",
+     "precisionDestination": "par République et Orchamps"
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "11",
+   "numLignePublic": "11",
+   "periurbain": false,
+   "couleurFond": "C592BE"
+  },
+  {
+   "libellePublic": "Pôle Temis <> Prés de Vaux",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 30,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Prés de Vaux",
+     "id": "49-8",
+     "precisionDestination": "par Chemin Français et République"
+    },
+    {
+     "sensAller": false,
+     "destination": "Pôle Temis",
+     "id": "49-1",
+     "precisionDestination": "par République"
+    }
+   ],
+   "couleurTexte": "000000",
+   "id": "12",
+   "numLignePublic": "12",
+   "periurbain": false,
+   "couleurFond": "7BC6BC"
+  },
+  {
+   "libellePublic": "Hauts de Chailluz <> Pôle Temis",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 40,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Temis",
+     "id": "148-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Besançon - Hauts de Chailluz",
+     "id": "148-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "20",
+   "numLignePublic": "20",
+   "periurbain": true,
+   "couleurFond": "5C6970"
+  },
+  {
+   "libellePublic": "Port Douvot <> Pôle Chamars",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 40,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Chamars",
+     "id": "140-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Besançon - Port Douvot",
+     "id": "140-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "21",
+   "numLignePublic": "21",
+   "periurbain": true,
+   "couleurFond": "5C6970"
+  },
+  {
+   "libellePublic": "Avanne-Aveney <> CHU Minjoz",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 40,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - CHU Minjoz",
+     "id": "195-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Avanne-Aveney - Mairie",
+     "id": "195-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "22",
+   "numLignePublic": "22",
+   "periurbain": true,
+   "couleurFond": "5C6970"
+  },
+  {
+   "libellePublic": "La Vèze <> Pôle Chamars",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 40,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon Pôle Chamars",
+     "id": "133-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Chapelle des Buis / La Vèze",
+     "id": "133-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "23",
+   "numLignePublic": "23",
+   "periurbain": true,
+   "couleurFond": "5C6970"
+  },
+  {
+   "libellePublic": "Chaudanne <> Pôle Chamars",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 40,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Chamars",
+     "id": "169-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Besançon - Chaudanne",
+     "id": "169-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "24",
+   "numLignePublic": "24",
+   "periurbain": true,
+   "couleurFond": "5C6970"
+  },
+  {
+   "libellePublic": "Vorges-les-Pins <> Pôle Micropolis",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon",
+     "id": "122-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Vorges-les-Pins",
+     "id": "122-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "009EE0",
+   "id": "51",
+   "numLignePublic": "51",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "Montferrand-le-Château <> Pôle Micropolis",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Micropolis",
+     "id": "122-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Montferrand-le-Château",
+     "id": "122-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "009EE0",
+   "id": "52",
+   "numLignePublic": "52",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "Saint-Vit <> Pôle Micropolis",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Micropolis",
+     "id": "122-0",
+     "precisionDestination": "dessert René Char"
+    },
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Micropolis",
+     "id": "122-1",
+     "precisionDestination": "dessert René Char"
+    },
+    {
+     "sensAller": false,
+     "destination": "Saint-Vit - La Faucine",
+     "id": "122-2",
+     "precisionDestination": "dessert René Char"
+    }
+   ],
+   "couleurTexte": "009EE0",
+   "id": "53",
+   "numLignePublic": "53",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "Boussières <> Pôle Micropolis",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Micropolis",
+     "id": "122-0",
+     "precisionDestination": "dessert Maison de retraite"
+    },
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Micropolis",
+     "id": "122-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Boussières - Chemin de Chaux",
+     "id": "122-3",
+     "precisionDestination": "dessert Maison de retraite"
+    },
+    {
+     "sensAller": false,
+     "destination": "Boussières - Chemin de Chaux",
+     "id": "122-2",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "009EE0",
+   "id": "54",
+   "numLignePublic": "54",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "Boussières <> Pôle Micropolis",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Micropolis",
+     "id": "122-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Boussières - Maroc",
+     "id": "122-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "009EE0",
+   "id": "55",
+   "numLignePublic": "55",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "Osselle-Routelle / Byans-sur-Doubs <> Pôle Micropolis",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Micropolis",
+     "id": "122-2",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Micropolis",
+     "id": "122-3",
+     "precisionDestination": "dessert Chemaudin ZI"
+    },
+    {
+     "sensAller": false,
+     "destination": "Osselle-Routelle / Byans-sur-Doubs",
+     "id": "122-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Osselle-Routelle / Byans-sur-Doubs",
+     "id": "122-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "009EE0",
+   "id": "56",
+   "numLignePublic": "56",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "Dannemarie-sur-Crète <> Pôle Micropolis",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Micropolis",
+     "id": "122-1",
+     "precisionDestination": "ne dessert pas Chemaudin ZI"
+    },
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Micropolis",
+     "id": "122-2",
+     "precisionDestination": "dessert Chemaudin ZI"
+    },
+    {
+     "sensAller": false,
+     "destination": "Dannemarie-sur-Crète - Eglise",
+     "id": "122-3",
+     "precisionDestination": "ne dessert pas Chemaudin ZI"
+    },
+    {
+     "sensAller": false,
+     "destination": "Dannemarie-sur-Crète - Gare",
+     "id": "122-0",
+     "precisionDestination": "Direct"
+    },
+    {
+     "sensAller": false,
+     "destination": "Dannemarie-sur-Crète - Eglise",
+     "id": "122-4",
+     "precisionDestination": "desserte Chemaudin ZI"
+    }
+   ],
+   "couleurTexte": "009EE0",
+   "id": "57",
+   "numLignePublic": "57",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "Mazerolles-le-Salin <> Pôle Micropolis",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - UFR Santé",
+     "id": "122-5",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": true,
+     "destination": "Hauts-du-Chazal",
+     "id": "122-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Micropolis",
+     "id": "122-4",
+     "precisionDestination": "dessert Chemaudin Zone de l'Echange"
+    },
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Micropolis",
+     "id": "122-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Mazerolles-le-Salin - Place du Village",
+     "id": "122-2",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Chemaudin et Vaux - zone de l'échange",
+     "id": "122-3",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "009EE0",
+   "id": "58",
+   "numLignePublic": "58",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "Saint-Vit <>Pôle Micropolis",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Micropolis",
+     "id": "122-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Saint-Vit - Bois Murie",
+     "id": "122-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "009EE0",
+   "id": "59",
+   "numLignePublic": "59",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "Hauts du Chazal / Châteaufarine <> Pôle Temis",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Temis",
+     "id": "122-2",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Hauts du Chazal / Châteaufarine",
+     "id": "122-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Hauts du Chazal / Châteaufarine",
+     "id": "122-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "EE7B00",
+   "id": "61",
+   "numLignePublic": "61",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "Noironte <> Pôle Temis",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Temis",
+     "id": "122-1",
+     "precisionDestination": "via Vieux Village / ZA Grandes Leurosses"
+    },
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Temis",
+     "id": "122-2",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Temis",
+     "id": "122-6",
+     "precisionDestination": "via collège Cartannaz"
+    },
+    {
+     "sensAller": false,
+     "destination": "Noironte - Place",
+     "id": "122-4",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Noironte - Place",
+     "id": "122-5",
+     "precisionDestination": "via ZA Grandes Leurosses / Vieux Village"
+    },
+    {
+     "sensAller": false,
+     "destination": "Noironte - Place",
+     "id": "122-3",
+     "precisionDestination": "via collège Cartannaz"
+    }
+   ],
+   "couleurTexte": "EE7B00",
+   "id": "62",
+   "numLignePublic": "62",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "Chaucenne <> Pôle Temis",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Temis",
+     "id": "122-4",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Temis",
+     "id": "122-3",
+     "precisionDestination": "via collège Cartannaz"
+    },
+    {
+     "sensAller": false,
+     "destination": "Chaucenne - Abribus",
+     "id": "122-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Chaucenne - Abribus",
+     "id": "122-2",
+     "precisionDestination": "via collège Cartannaz"
+    },
+    {
+     "sensAller": false,
+     "destination": "Chaucenne - Abribus",
+     "id": "122-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "EE7B00",
+   "id": "63",
+   "numLignePublic": "63",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "École-Valentin <> Pôle Temis",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Temis",
+     "id": "122-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Ecole Valentin - Espace Valentin",
+     "id": "122-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "EE7B00",
+   "id": "64",
+   "numLignePublic": "64",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "Devecey / Venise <> Pôle Temis",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Temis",
+     "id": "122-1",
+     "precisionDestination": "Départ CC Devecey"
+    },
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Temis",
+     "id": "122-0",
+     "precisionDestination": "Ne dessert pas Châtillon et Valentin"
+    },
+    {
+     "sensAller": false,
+     "destination": "Devecey / Venise",
+     "id": "122-2",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "EE7B00",
+   "id": "65",
+   "numLignePublic": "65",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "Les Auxons <> Pôle Temis",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Temis",
+     "id": "122-1",
+     "precisionDestination": "ne dessert pas Miserey / Ecole Valentin"
+    },
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Temis",
+     "id": "122-2",
+     "precisionDestination": "ne desserte pas Ecole Valentin"
+    },
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Temis",
+     "id": "122-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Les Auxons - Village",
+     "id": "122-3",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Les Auxons - Village",
+     "id": "122-4",
+     "precisionDestination": "ne dessert pas Ecole Valentin"
+    }
+   ],
+   "couleurTexte": "EE7B00",
+   "id": "66",
+   "numLignePublic": "66",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "Châtillon-le-Duc <> Pôle Temis",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Temis",
+     "id": "122-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Châtillon-le-Duc - Chemin des Tilles",
+     "id": "122-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "EE7B00",
+   "id": "67",
+   "numLignePublic": "67",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "Cussey-sur-l’Ognon <> Pôle Temis",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Temis",
+     "id": "122-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Cussey-sur-l'Ognon - Eglise",
+     "id": "122-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "EE7B00",
+   "id": "68",
+   "numLignePublic": "68",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "Marchaux Chaudefontaine <> Pôle Orchamps",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Orchamps",
+     "id": "122-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Marchaux Chaudefontaine",
+     "id": "122-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "D2528B",
+   "id": "71",
+   "numLignePublic": "71",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "Thise <> Pôle Orchamps",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Orchamps",
+     "id": "122-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Thise - Horizon",
+     "id": "122-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "D2528B",
+   "id": "72",
+   "numLignePublic": "72",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "Amagney <> Pôle Orchamps",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Orchamps",
+     "id": "122-0",
+     "precisionDestination": "dessert Hôpital et Centre Commercial"
+    },
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Orchamps",
+     "id": "122-1",
+     "precisionDestination": "dessert Novillars - Hôpital"
+    },
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Orchamps",
+     "id": "122-2",
+     "precisionDestination": "ne dessert pas Novillars - Hôpital"
+    },
+    {
+     "sensAller": false,
+     "destination": "Novillars - Hôpital",
+     "id": "122-4",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Amagney - Malmaison",
+     "id": "122-5",
+     "precisionDestination": "dessert Centre Commercial et Hôpital"
+    },
+    {
+     "sensAller": false,
+     "destination": "Amagney - Malmaison",
+     "id": "122-3",
+     "precisionDestination": "ne dessert pas Novillars - Hôpital"
+    }
+   ],
+   "couleurTexte": "D2528B",
+   "id": "73",
+   "numLignePublic": "73",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "Deluz <> Pôle Orchamps",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Orchamps",
+     "id": "122-2",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Orchamps",
+     "id": "122-3",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Deluz - Fretille",
+     "id": "122-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Deluz - Fretille",
+     "id": "122-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "D2528B",
+   "id": "74",
+   "numLignePublic": "74",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "Vaire <> Pôle Orchamps",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Orchamps",
+     "id": "122-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Orchamps",
+     "id": "122-0",
+     "precisionDestination": "dessert Chalezeule - Centre Commercial"
+    },
+    {
+     "sensAller": false,
+     "destination": "Vaire - Village",
+     "id": "122-2",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Vaire - Village",
+     "id": "122-3",
+     "precisionDestination": "dessert Chalezeule - Centre Commercial"
+    }
+   ],
+   "couleurTexte": "D2528B",
+   "id": "75",
+   "numLignePublic": "75",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "Bregille <> Pôle Orchamps",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Orchamps",
+     "id": "122-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Besançon - Gravirot",
+     "id": "122-2",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "D2528B",
+   "id": "76",
+   "numLignePublic": "76",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "Nancray <> Pôle Chamars",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Chamars",
+     "id": "142-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Nancray - Les Pins",
+     "id": "142-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "009036",
+   "id": "81",
+   "numLignePublic": "81",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "Montfaucon <> Pôle Chamars",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Chamars",
+     "id": "122-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Montfaucon - La Vierge",
+     "id": "122-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "009036",
+   "id": "82",
+   "numLignePublic": "82",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "Saône / Mamirolle <> Pôle Chamars",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Chamars",
+     "id": "138-1",
+     "precisionDestination": "Départ Saône Etoile"
+    },
+    {
+     "sensAller": false,
+     "destination": "Saône / Mamirolle",
+     "id": "138-0",
+     "precisionDestination": "Destination Saône Etoile"
+    }
+   ],
+   "couleurTexte": "009036",
+   "id": "83",
+   "numLignePublic": "83",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "Saône <> Pôle Micropolis",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Micropolis",
+     "id": "138-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Saône - Loupiots",
+     "id": "138-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "009036",
+   "id": "84",
+   "numLignePublic": "84",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "Fontain <> Pôle Chamars",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Chamars",
+     "id": "127-1",
+     "precisionDestination": "dessert les hameaux de Fontain"
+    },
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Chamars",
+     "id": "127-0",
+     "precisionDestination": "ne dessert pas les hameaux de Fontain"
+    },
+    {
+     "sensAller": false,
+     "destination": "Fontain - Le Croc",
+     "id": "127-2",
+     "precisionDestination": "dessert les hameaux de Fontain"
+    }
+   ],
+   "couleurTexte": "009036",
+   "id": "85",
+   "numLignePublic": "85",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "Pugey <> Pôle Chamars",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Chamars",
+     "id": "122-2",
+     "precisionDestination": "départ Pugey - Les Clairons"
+    },
+    {
+     "sensAller": false,
+     "destination": "Pugey - Les Clairons",
+     "id": "122-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "009036",
+   "id": "86",
+   "numLignePublic": "86",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "La Malate <> Centre-Ville - St Amour",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 50,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Saint Amour",
+     "id": "122-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Montfaucon - La Malate",
+     "id": "122-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "009036",
+   "id": "87",
+   "numLignePublic": "87",
+   "periurbain": true,
+   "couleurFond": "FFFFFF"
+  },
+  {
+   "libellePublic": "Polyclinque FC <>Pôle Temis",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 70,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Polyclinique",
+     "id": "175-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Temis",
+     "id": "175-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "99",
+   "numLignePublic": "Ginko Cliniques",
+   "periurbain": true,
+   "couleurFond": "E2001A"
+  },
+  {
+   "libellePublic": "Chalezeule > CHU J.Minjoz",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 70,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "CHU Minjoz",
+     "id": "175-0",
+     "precisionDestination": "par Centre-ville - Granvelle"
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "98",
+   "numLignePublic": "Ginko Hôpital",
+   "periurbain": true,
+   "couleurFond": "006AB3"
+  },
+  {
+   "libellePublic": "Saint-Vit La Faucine <> Saint-Vit Gare",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 70,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Saint-Vit - Les Vallons",
+     "id": "122-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Saint-Vit - La Faucine",
+     "id": "122-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "501",
+   "numLignePublic": "Proxi A",
+   "periurbain": true,
+   "couleurFond": "ed145b"
+  },
+  {
+   "libellePublic": "Saint-Vit <>Byans-sur-Doubs",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 70,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Saint Vit - Zone des Belles Ouvrières",
+     "id": "122-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Byans-sur-Doubs - Gare",
+     "id": "122-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "502",
+   "numLignePublic": "Proxi B",
+   "periurbain": true,
+   "couleurFond": "ed145b"
+  },
+  {
+   "libellePublic": "Dannemarie-sur-Crète <>Pouilley-Français",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 70,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Saint-Vit - Centre-Ville",
+     "id": "122-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Pouilley-Français - Bois Murie",
+     "id": "122-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "503",
+   "numLignePublic": "Proxi C",
+   "periurbain": true,
+   "couleurFond": "ed145b"
+  },
+  {
+   "libellePublic": "Pouilley-les-Vignes <> Noironte",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 70,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Pouilley-les-Vignes - Grandes Leurosses",
+     "id": "122-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Noironte - Place",
+     "id": "122-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "504",
+   "numLignePublic": "Proxi D",
+   "periurbain": true,
+   "couleurFond": "ed145b"
+  },
+  {
+   "libellePublic": "Pouilley-les-Vignes <> Chaucenne",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 70,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Pouilley-les-Vignes - Grandes Leurosses",
+     "id": "122-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Chaucenne - Abribus",
+     "id": "122-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "505",
+   "numLignePublic": "Proxi E",
+   "periurbain": true,
+   "couleurFond": "ed145b"
+  },
+  {
+   "libellePublic": "Devecey <> Palise",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 70,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Devecey - Centre-Commercial",
+     "id": "122-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Vieilley - Grand Sauçois",
+     "id": "122-0",
+     "precisionDestination": "ne desset pas Bonnay / Merey-Vieilley"
+    },
+    {
+     "sensAller": false,
+     "destination": "Vieilley - Grand Sauçois",
+     "id": "122-2",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "506",
+   "numLignePublic": "Proxi F",
+   "periurbain": true,
+   "couleurFond": "ed145b"
+  },
+  {
+   "libellePublic": "École-Valentin <> Cussey-sur-l'Ognon",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 70,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Ecole-Valentin",
+     "id": "122-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Cussey sur l'Ognon",
+     "id": "122-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "507",
+   "numLignePublic": "Proxi G",
+   "periurbain": true,
+   "couleurFond": "ed145b"
+  },
+  {
+   "libellePublic": "Roche-lez-Beaupré <> Vaire",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 70,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Roche lez Beaupré",
+     "id": "122-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Vaire",
+     "id": "122-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "508",
+   "numLignePublic": "Proxi H",
+   "periurbain": true,
+   "couleurFond": "ed145b"
+  },
+  {
+   "libellePublic": "Saône <> Fontain",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 70,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Saône",
+     "id": "122-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Fontain",
+     "id": "122-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "509",
+   "numLignePublic": "Proxi I",
+   "periurbain": true,
+   "couleurFond": "ed145b"
+  },
+  {
+   "libellePublic": "Saône <> Nancray",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 70,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Saône",
+     "id": "122-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Nancray",
+     "id": "122-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "510",
+   "numLignePublic": "Proxi J",
+   "periurbain": true,
+   "couleurFond": "ed145b"
+  },
+  {
+   "libellePublic": "Mamirolle <> Le Gratteris",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 70,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Saône",
+     "id": "122-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Le Gratteris",
+     "id": "122-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "511",
+   "numLignePublic": "Proxi K",
+   "periurbain": true,
+   "couleurFond": "ed145b"
+  },
+  {
+   "libellePublic": "Saône <> Mamirolle",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 70,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Saône",
+     "id": "122-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "La Chevillotte",
+     "id": "122-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "512",
+   "numLignePublic": "Proxi L",
+   "periurbain": true,
+   "couleurFond": "ed145b"
+  },
+  {
+   "libellePublic": "Saône <> Nancray",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 70,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Saône",
+     "id": "122-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Morre",
+     "id": "122-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "513",
+   "numLignePublic": "Proxi M",
+   "periurbain": true,
+   "couleurFond": "ed145b"
+  },
+  {
+   "libellePublic": "Busy <> Montferrand-le-Château",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 70,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Montferrand-le-Château",
+     "id": "96-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Busy",
+     "id": "96-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "514",
+   "numLignePublic": "Proxi N",
+   "periurbain": true,
+   "couleurFond": "ed145b"
+  },
+  {
+   "libellePublic": "Thise <> Roche-lez-Beaupré",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 70,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Roche lez Beaupré",
+     "id": "96-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Thise",
+     "id": "96-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "515",
+   "numLignePublic": "Proxi O",
+   "periurbain": true,
+   "couleurFond": "ed145b"
+  },
+  {
+   "libellePublic": "Gare Franche-Comté TGV <> Pôle Temis",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 70,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon",
+     "id": "122-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Gare Besançon Franche-Comté TGV",
+     "id": "122-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "521",
+   "numLignePublic": "Proxi TGV 1",
+   "periurbain": true,
+   "couleurFond": "ed145b"
+  },
+  {
+   "libellePublic": "Gare Franche-Comté TGV <> Châtillon-le-Duc",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 70,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Gare Besançon Franche-Comté TGV",
+     "id": "122-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Châtillon-le-Duc",
+     "id": "122-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "522",
+   "numLignePublic": "Proxi TGV 2",
+   "periurbain": true,
+   "couleurFond": "ed145b"
+  },
+  {
+   "libellePublic": "Gare Franche-Comté TGV <> Pirey",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 70,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Gare Besançon Franche-Comté TGV",
+     "id": "122-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Pelousey",
+     "id": "122-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "523",
+   "numLignePublic": "Proxi TGV 3",
+   "periurbain": true,
+   "couleurFond": "ed145b"
+  },
+  {
+   "libellePublic": "Gare Franche-Comté TGV <> Palise",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 70,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Gare Besançon Franche-Comté TGV",
+     "id": "122-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Venise",
+     "id": "122-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "524",
+   "numLignePublic": "Proxi TGV 4",
+   "periurbain": true,
+   "couleurFond": "ed145b"
+  },
+  {
+   "libellePublic": "Collège Lycée Simone Veil <> Collège Diderot",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Collège Diderot",
+     "id": "144-0",
+     "precisionDestination": "via collège Voltaire"
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "31",
+   "numLignePublic": "D1",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Pôle Chamars <> Tilleroyes",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Chamars",
+     "id": "144-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Tilleroyes",
+     "id": "144-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "32",
+   "numLignePublic": "D2",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Flore <> Collège Clairs Soleils",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Collège Clairs Soleils",
+     "id": "116-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Flore",
+     "id": "116-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "33",
+   "numLignePublic": "D3",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Lycée Ledoux <> Trey",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Lycée Ledoux",
+     "id": "145-1",
+     "precisionDestination": "par collège Camus"
+    },
+    {
+     "sensAller": false,
+     "destination": "Trey",
+     "id": "145-0",
+     "precisionDestination": "par collège Camus"
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "34",
+   "numLignePublic": "D4",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Lycée P.A Pâris <> Gare Viotte",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Founottes",
+     "id": "116-1",
+     "precisionDestination": "par Lycée Ledoux"
+    },
+    {
+     "sensAller": false,
+     "destination": "Gare Viotte",
+     "id": "116-0",
+     "precisionDestination": "par Lycée Ledoux"
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "35",
+   "numLignePublic": "D5",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Lycée Pergaud <> Pôle Micropolis",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Lycée Pergaud",
+     "id": "116-1",
+     "precisionDestination": "par Collège Notre Dame / Lycée St Jean"
+    },
+    {
+     "sensAller": false,
+     "destination": "Besançon - Pôle Micropolis",
+     "id": "116-0",
+     "precisionDestination": "par Lycée St Jean / Collège Notre Dame"
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "36",
+   "numLignePublic": "D6",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Collège Stendhal <> Maison des Sports",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Collège Stendhal",
+     "id": "116-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Parking Piscine",
+     "id": "116-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "37",
+   "numLignePublic": "D7",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Montboucons <> Collège Camus",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Collège Camus",
+     "id": "116-0",
+     "precisionDestination": "par Lycée Ledoux"
+    },
+    {
+     "sensAller": false,
+     "destination": "Montboucons",
+     "id": "116-1",
+     "precisionDestination": "par Lycée Ledoux"
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "38",
+   "numLignePublic": "D8",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Montarmots <> Collège Proudhon",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Collège Proudhon",
+     "id": "116-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Montarmots",
+     "id": "116-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "39",
+   "numLignePublic": "D9",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Pôle Micropolis <> Essarts L’Amour",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Pôle Micropolis",
+     "id": "116-1",
+     "precisionDestination": "par collège Voltaire / collège Diderot"
+    },
+    {
+     "sensAller": false,
+     "destination": "Besançon - Essarts L'Amour",
+     "id": "116-0",
+     "precisionDestination": "par collège Diderot / collège Voltaire"
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "40",
+   "numLignePublic": "D10",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Planoise <> Lycée P.A Pâris",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Lycée P.A Pâris",
+     "id": "143-0",
+     "precisionDestination": "via Besançon - Pôle Temis"
+    },
+    {
+     "sensAller": false,
+     "destination": "Planoise",
+     "id": "143-1",
+     "precisionDestination": "via Besançon - pôle Temis"
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "41",
+   "numLignePublic": "D11",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Villars-St-Georges <> Pôle Micropolis",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon",
+     "id": "116-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Villars St Georges",
+     "id": "116-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "105",
+   "numLignePublic": "D101",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Pôle Micropolis <>Lycée Pergaud",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Orchamps",
+     "id": "176-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Micropolis",
+     "id": "176-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "104",
+   "numLignePublic": "D104",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Vorges-les-Pins <> Collège Voltaire",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon",
+     "id": "105-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Vorges-les-Pins",
+     "id": "105-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "109",
+   "numLignePublic": "D110",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Rancenay <> Collège Voltaire",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon",
+     "id": "113-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Rancenay",
+     "id": "113-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "111",
+   "numLignePublic": "D111",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Montferrand-le-Château <> Collège Voltaire",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon",
+     "id": "112-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Montferrand-le-Château",
+     "id": "112-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "112",
+   "numLignePublic": "D112",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Grandfontaine <> Collège Voltaire",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon",
+     "id": "112-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Grandfontaine",
+     "id": "112-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "114",
+   "numLignePublic": "D114",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Boussières <> Collège Jean Jaurès",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Saint Vit",
+     "id": "112-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Boussières",
+     "id": "112-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "122",
+   "numLignePublic": "D122",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Torpes <> Collège Jean Jaurès",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Saint Vit",
+     "id": "112-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Torpes",
+     "id": "112-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "123",
+   "numLignePublic": "D123",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Villars-St-Georges <> Collège Jean Jaurès",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Saint Vit",
+     "id": "112-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Byans-sur-Doubs",
+     "id": "112-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "124",
+   "numLignePublic": "D124",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Dannemarie-sur-Crète <> Collège Jean Jaurès",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Saint Vit",
+     "id": "112-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Dannemarie-sur-Crête",
+     "id": "112-2",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Dannemarie",
+     "id": "112-0",
+     "precisionDestination": "ne dessert pas Velesmes Essarts"
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "125",
+   "numLignePublic": "D125",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Franois <> Collège Jean Jaurès",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Saint Vit",
+     "id": "112-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Franois",
+     "id": "112-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "126",
+   "numLignePublic": "D126",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Osselle-Routelle <> Collège Jean Jaurès",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Saint Vit",
+     "id": "112-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Osselle",
+     "id": "112-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "127",
+   "numLignePublic": "D127",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Besançon <> Collège Jean Jaures",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Saint Vit",
+     "id": "112-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Besançon",
+     "id": "112-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "128",
+   "numLignePublic": "D128",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Saint Vit <> Collège Jean Jaures",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Saint Vit",
+     "id": "50-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Velesmes-Essarts",
+     "id": "50-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "129",
+   "numLignePublic": "D129",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Chaucenne <> Lycée J.Haag",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon",
+     "id": "116-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Chaucenne",
+     "id": "116-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "201",
+   "numLignePublic": "D201",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Mazerolles-le-Salin <> Lycée Ledoux",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Temis",
+     "id": "116-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "202",
+   "numLignePublic": "D202",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Pôle Temis <> Lycée Pergaud",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Orchamps",
+     "id": "116-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Temis",
+     "id": "116-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "203",
+   "numLignePublic": "D203",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Venise <> Pôle Temis",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Temis",
+     "id": "116-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Vieilley",
+     "id": "116-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "205",
+   "numLignePublic": "D205",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Cussey-sur-l'Ognon <> Pôle Temis",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Temis",
+     "id": "116-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Geneuille",
+     "id": "116-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "206",
+   "numLignePublic": "D206",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Pôle Temis <> UFR Santé",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "UFR Médecine Pharma",
+     "id": "87-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "208",
+   "numLignePublic": "D208",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "École-Valentin <> Collège Camus",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon",
+     "id": "112-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Miserey",
+     "id": "112-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "210",
+   "numLignePublic": "D210",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Pirey <> Collège Camus",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon",
+     "id": "112-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Pirey",
+     "id": "112-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "211",
+   "numLignePublic": "D211",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Miserey-Salines <> Collège Camus",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon",
+     "id": "112-2",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Miserey",
+     "id": "112-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "212",
+   "numLignePublic": "D212",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Oselle-Routelle <> Collège Cartannaz",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Pirey",
+     "id": "175-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Osselle",
+     "id": "175-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "220",
+   "numLignePublic": "D220",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Dannemarie-sur-Crète <> Collège Cartannaz",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Pirey",
+     "id": "175-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Saint Vit",
+     "id": "175-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "221",
+   "numLignePublic": "D221",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Chemaudin et Vaux <> Collège Cartannaz",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Pirey",
+     "id": "175-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Mazerolles-le-Salin",
+     "id": "175-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "222",
+   "numLignePublic": "D222",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Pouilley-les-Vignes <> Collège Cartannaz",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Pirey",
+     "id": "175-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Thoraise",
+     "id": "175-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "223",
+   "numLignePublic": "D223",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Les Auxons <> Collège Cartannaz",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Pirey",
+     "id": "175-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Geneuille",
+     "id": "175-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "224",
+   "numLignePublic": "D224",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Busy <> Collège Cartannaz",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Pirey",
+     "id": "127-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Busy",
+     "id": "127-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "225",
+   "numLignePublic": "D225",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Collège Claude Girard <> Collège Cartannaz",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Pirey",
+     "id": "127-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Châtillon-le-Duc",
+     "id": "127-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "226",
+   "numLignePublic": "D226",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Pôle Temis <> Collège Cartannaz",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Pouilley-les-Vignes",
+     "id": "112-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Besançon",
+     "id": "112-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "227",
+   "numLignePublic": "D227",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Miserey-Salines <> Collège Claude Girard",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Châtillon-le-Duc",
+     "id": "115-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Miserey",
+     "id": "115-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "231",
+   "numLignePublic": "D231",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "École-Valentin <> Collège Claude Girard",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Châtillon-le-Duc",
+     "id": "115-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Temis",
+     "id": "115-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "232",
+   "numLignePublic": "D232",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Les Auxons <> Collège Claude Girard",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Châtillon-le-Duc",
+     "id": "112-2",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Les Auxons",
+     "id": "112-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Les Auxons",
+     "id": "112-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "233",
+   "numLignePublic": "D233",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Les Auxons <> Collège Claude Girard",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Châtillon-le-Duc",
+     "id": "112-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Les Auxons",
+     "id": "112-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "234",
+   "numLignePublic": "D234",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Bonnay <> Collège Claude Girard",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Châtillon-le-Duc",
+     "id": "112-2",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Venise",
+     "id": "112-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "235",
+   "numLignePublic": "D235",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Cussey-sur-l'Ognon <> Collège Claude Girard",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Châtillon-le-Duc",
+     "id": "112-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Cussey sur l'Ognon",
+     "id": "112-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "236",
+   "numLignePublic": "D236",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Vieilley <> Collège Claude Girard",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Châtillon-le-Duc",
+     "id": "112-2",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Venise",
+     "id": "112-3",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Venise",
+     "id": "112-1",
+     "precisionDestination": "ne dessert pas les Vernes"
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "237",
+   "numLignePublic": "D237",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Geneuille <> Collège Claude Girard",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Châtillon-le-Duc",
+     "id": "112-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Geneuille",
+     "id": "112-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "238",
+   "numLignePublic": "D238",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Devecey <> Collège Claude Girard",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Châtillon-le-Duc",
+     "id": "46-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Devecey",
+     "id": "46-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "239",
+   "numLignePublic": "D239",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Chaucenne <> Collège Pompidou",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Pouilley-les-Vignes",
+     "id": "115-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Chaucenne",
+     "id": "115-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "240",
+   "numLignePublic": "D240",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Serre-les-Sapins <> Collège Pompidou",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Pouilley-les-Vignes",
+     "id": "115-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Franois",
+     "id": "115-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "241",
+   "numLignePublic": "D241",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Chemaudin et Vaux <> Collège Pompidou",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Pouilley-les-Vignes",
+     "id": "115-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Chemaudin",
+     "id": "115-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "242",
+   "numLignePublic": "D242",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Mazerolles-le-Salin <> Collège Pompidou",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Pouilley-les-Vignes",
+     "id": "115-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Chemaudin",
+     "id": "115-2",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "243",
+   "numLignePublic": "D243",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Franois <> Collège Pompidou",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Pouilley-les-Vignes",
+     "id": "112-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Franois",
+     "id": "112-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "244",
+   "numLignePublic": "D244",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Franois <> Collège Pompidou",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Pouilley-les-Vignes",
+     "id": "112-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Franois",
+     "id": "112-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "245",
+   "numLignePublic": "D245",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Pouilley-les-Vignes <> Collège Pompidou",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Pouilley-les-Vignes",
+     "id": "112-2",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Pouilley-les-Vignes",
+     "id": "112-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "246",
+   "numLignePublic": "D246",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Noironte <> Collège Pompidou",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Pouilley-les-Vignes",
+     "id": "112-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Noironte",
+     "id": "112-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "247",
+   "numLignePublic": "D247",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Pelousey <> Collège Pompidou",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Pouilley-les-Vignes",
+     "id": "112-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Pelousey",
+     "id": "112-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "248",
+   "numLignePublic": "D248",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Pôle Ochamps <> Lycée J.Haag",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Villars St Georges",
+     "id": "156-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "301",
+   "numLignePublic": "D301",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Chalèze <> Collège Clairs Soleils",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon",
+     "id": "152-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Chalèze",
+     "id": "152-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "310",
+   "numLignePublic": "D310",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Roche-lez-Beaupré <> Collège Clairs Soleils",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon",
+     "id": "152-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Roche lez Beaupré",
+     "id": "152-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "311",
+   "numLignePublic": "D311",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Roche-lez-Beaupré <> Collège Clairs Soleils",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon",
+     "id": "152-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Roche lez Beaupré",
+     "id": "152-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "312",
+   "numLignePublic": "D312",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Thise <> Collège Clairs Soleils",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon",
+     "id": "152-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Thise",
+     "id": "152-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "313",
+   "numLignePublic": "D313",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Thise <> Collège Clairs Soleils",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon",
+     "id": "152-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Thise",
+     "id": "152-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "314",
+   "numLignePublic": "D314",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Chaudefontaine <> Collège Proudhon",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon",
+     "id": "112-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Marchaux-Chaudefontaine",
+     "id": "112-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "323",
+   "numLignePublic": "D323",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Champoux <> Collège Proudhon",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon",
+     "id": "112-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Marchaux-Chaudefontaine",
+     "id": "112-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "324",
+   "numLignePublic": "D324",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Nancray <> Lycée St Jean",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Victor Gallois",
+     "id": "116-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Nancray",
+     "id": "116-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "401",
+   "numLignePublic": "D401",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Montfaucon <> Lycée St Jean",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Victor Gallois",
+     "id": "116-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "402",
+   "numLignePublic": "D402",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Saône <> Lycée St Jean",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Victor Gallois",
+     "id": "116-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": true,
+     "destination": "Besançon",
+     "id": "116-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Le Gratteris",
+     "id": "116-2",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "403",
+   "numLignePublic": "D403",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Fontain <> Lycée St Jean",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Victor Gallois",
+     "id": "116-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Fontain",
+     "id": "116-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "404",
+   "numLignePublic": "D404",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Larnod <> Pôle Micropolis",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Micropolis",
+     "id": "116-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Larnod",
+     "id": "116-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "405",
+   "numLignePublic": "D405",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Pôle Chamars <> Montfaucon",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Montfaucon",
+     "id": "116-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Chamars",
+     "id": "116-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "406",
+   "numLignePublic": "D406",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Le Gratteris <> Lycée St Jean",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon - Victor Gallois",
+     "id": "116-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "407",
+   "numLignePublic": "D407",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Fontain <> Collège Entre Deux Velles",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Saône",
+     "id": "112-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Fontain",
+     "id": "112-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "410",
+   "numLignePublic": "D410",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "La Vèze <> Collège Entre Deux Velles",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Saône",
+     "id": "112-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "La Vèze",
+     "id": "112-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "411",
+   "numLignePublic": "D411",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Le Gratteris <> Collège Entre Deux Velles",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Saône",
+     "id": "112-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Le Gratteris",
+     "id": "112-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "412",
+   "numLignePublic": "D412",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Nancray <> Collège Entre Deux Velles",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Saône",
+     "id": "112-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Nancray",
+     "id": "112-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "413",
+   "numLignePublic": "D413",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Mamirolle <> Collège Entre Deux Velles",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Saône",
+     "id": "112-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "La Chevillotte",
+     "id": "112-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "414",
+   "numLignePublic": "D414",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Montfaucon <> Collège Entre Deux Velles",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Saône",
+     "id": "112-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Montfaucon",
+     "id": "112-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "415",
+   "numLignePublic": "D415",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Chapelle-des-Buis <> Collège Entre Deux Velles",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Saône",
+     "id": "112-2",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Chapelle des Buis",
+     "id": "112-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "416",
+   "numLignePublic": "D416",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Morre <> Collège Entre Deux Velles",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Saône",
+     "id": "112-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Morre",
+     "id": "112-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "417",
+   "numLignePublic": "D417",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Gennes <> Collège Entre Deux Velles",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Saône",
+     "id": "112-0",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Nancray",
+     "id": "112-1",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "418",
+   "numLignePublic": "D418",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Chalèze <> Collège Lumière",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "La Malate",
+     "id": "112-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Chalèze",
+     "id": "112-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "420",
+   "numLignePublic": "D420",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  },
+  {
+   "libellePublic": "Fontain <> Collège Lumière",
+   "scolaire": true,
+   "modeTransport": 0,
+   "typologie": 60,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Besançon",
+     "id": "112-1",
+     "precisionDestination": ""
+    },
+    {
+     "sensAller": false,
+     "destination": "Arguel",
+     "id": "112-0",
+     "precisionDestination": ""
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "421",
+   "numLignePublic": "D421",
+   "periurbain": true,
+   "couleurFond": "E8526B"
+  }
+ ]
+}

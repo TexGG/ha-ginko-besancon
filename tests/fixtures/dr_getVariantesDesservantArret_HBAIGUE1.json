@@ -1,0 +1,43 @@
+{
+ "ok": true,
+ "objets": [
+  {
+   "libellePublic": "Centre-ville - Battant  <> Espace Valentin",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 30,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Centre-ville - Battant",
+     "id": "70-2",
+     "precisionDestination": "par Gare Viotte"
+    }
+   ],
+   "couleurTexte": "FFFFFF",
+   "id": "8",
+   "numLignePublic": "8",
+   "periurbain": false,
+   "couleurFond": "00396B"
+  },
+  {
+   "libellePublic": "Pôle Temis <> Prés de Vaux",
+   "scolaire": false,
+   "modeTransport": 0,
+   "typologie": 30,
+   "variantes": [
+    {
+     "sensAller": true,
+     "destination": "Prés de Vaux",
+     "id": "49-8",
+     "precisionDestination": "par Chemin Français et République"
+    }
+   ],
+   "couleurTexte": "000000",
+   "id": "12",
+   "numLignePublic": "12",
+   "periurbain": false,
+   "couleurFond": "7BC6BC"
+  }
+ ]
+}

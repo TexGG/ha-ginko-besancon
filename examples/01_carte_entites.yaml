@@ -1,0 +1,17 @@
+# Carte native « Entités » : la plus simple, sans template.
+# Les capteurs de passage sont des horodatages : « format: relative » affiche
+# « dans 5 minutes ». Remplacez les entity_id par les vôtres
+# (Paramètres → Appareils et services → Ginko → l'arrêt).
+type: entities
+title: Henri Baigue
+state_color: false
+entities:
+  - entity: sensor.henri_baigue_8_centre_ville_battant
+    format: relative
+  - entity: sensor.henri_baigue_8_centre_ville_battant_2e_passage
+    format: relative
+  - entity: sensor.henri_baigue_12_pres_de_vaux
+    format: relative
+  - entity: sensor.henri_baigue_12_pres_de_vaux_2e_passage
+    format: relative
+  - entity: sensor.henri_baigue_infos_trafic

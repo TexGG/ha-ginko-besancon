@@ -1,0 +1,44 @@
+{
+ "ok": true,
+ "objets": {
+  "listeTemps": [
+   {
+    "latitude": 47.28573,
+    "destination": "Besançon - Pôle Temis",
+    "couleurTexte": "EE7B00",
+    "couleurFond": "FFFFFF",
+    "temps": "Non desservi",
+    "aideDecisionAffluence": "",
+    "tempsEnSeconde": 1490,
+    "accessibiliteArret": 0,
+    "accessibiliteVehicule": 0,
+    "phonetique": "Besançon - pôle Tèmisse",
+    "modeTransport": 0,
+    "idLigne": "66",
+    "tempsHTMLEnAlternance": "",
+    "numCircuit": "X-00",
+    "fiable": false,
+    "longitude": 5.981456,
+    "numVehicule": "",
+    "idInfoTrafic": 35092,
+    "idArret": "MISERE07",
+    "tauxDeCharge": -2,
+    "typeDeTemps": 2,
+    "precisionDestination": "",
+    "texteAffluence": "",
+    "tempsEnMinute": 25,
+    "sensAller": true,
+    "alternance": false,
+    "terminus": 1,
+    "affluence": -2,
+    "quai": "",
+    "nomArret": "Grande Charrière",
+    "numLignePublic": "66",
+    "tempsHTML": "<span class=\"gk-mot\">Non desservi</span>"
+   }
+  ],
+  "latitude": 47.28573,
+  "nomExact": "Miserey-Salines - Grande Charrière",
+  "longitude": 5.981456
+ }
+}

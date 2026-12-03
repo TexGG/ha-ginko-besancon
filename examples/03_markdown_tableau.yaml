@@ -1,0 +1,31 @@
+# Carte Markdown en tableau : Arrêt | Ligne | Direction | Prochains passages.
+# Aucun entity_id à adapter. Un astérisque signale un horaire théorique.
+# Pour un seul arrêt, ajoutez après « selectattr('attributes.rang', 'eq', 1) » :
+#   | selectattr('attributes.arret_id', 'eq', 'HBAIGUE1')
+type: markdown
+title: Bus et tram
+content: |-
+  {%- macro passages(s) -%}
+    {%- set ns = namespace(t=[]) -%}
+    {%- for p in s.attributes.passages -%}
+      {%- if p.heure_estimee -%}
+        {%- set m = ((as_datetime(p.heure_estimee) - now()).total_seconds() / 60) | round | int -%}
+        {%- set txt = '< 1 min' if m < 1 else (m ~ ' min' if m < 60 else as_timestamp(p.heure_estimee) | timestamp_custom('%H:%M')) -%}
+      {%- else -%}
+        {%- set txt = p.texte -%}
+      {%- endif -%}
+      {%- set ns.t = ns.t + [txt ~ ('' if p.temps_reel else '*')] -%}
+    {%- endfor -%}
+    {{- ns.t | join(' · ') if ns.t else '—' -}}
+  {%- endmacro -%}
+  {%- set departs = expand(integration_entities('ginko'))
+       | selectattr('attributes.rang', 'defined')
+       | selectattr('attributes.rang', 'eq', 1)
+       | sort(attribute='attributes.ligne') | sort(attribute='attributes.arret') -%}
+  | Arrêt | Ligne | Direction | Prochains passages |
+  |:--|:--:|:--|:--|
+  {%- for s in departs %}
+  | {{ s.attributes.arret }} | **{{ s.attributes.ligne }}** | {{ s.attributes.direction }} | {{ passages(s) }} |
+  {%- endfor %}
+
+  <sub>* horaire théorique · Données Ginko / Grand Besançon Métropole (ODbL)</sub>

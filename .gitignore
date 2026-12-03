@@ -1,0 +1,24 @@
+# Secrets: the API key lives only here and in the Home Assistant config entry
+.env
+
+# Local Claude Code instructions (personal, not published)
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

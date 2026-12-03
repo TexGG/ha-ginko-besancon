@@ -1,0 +1,78 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Ginko API key",
+        "description": "Enter your Ginko API key. A temporary 24 h key can be generated on https://api.ginko.voyage/.",
+        "data": { "api_key": "API key" }
+      },
+      "stops": {
+        "title": "Stops",
+        "description": "Choose one or more stop names. The next step shows each physical stop (one per direction, bus or tram) with its lines and directions.",
+        "data": { "names": "Stop names" }
+      },
+      "quays": {
+        "title": "Directions",
+        "description": "Tick the physical stops to follow. Each one serves a single direction; \"(arrivée)\" marks the arrival platform of a terminus.",
+        "data": {
+          "stops": "Physical stops",
+          "nb_departures": "Number of departures per line"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Ginko API key expired",
+        "description": "The Ginko API key is invalid or expired. Enter a new key; stops and entities are kept.",
+        "data": { "api_key": "API key" }
+      },
+      "reconfigure": {
+        "title": "Replace the Ginko API key",
+        "description": "Enter the new API key; stops and entities are kept.",
+        "data": { "api_key": "API key" }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid or expired API key.",
+      "cannot_connect": "Unable to reach the Ginko API.",
+      "invalid_stops": "Select at least one valid stop.",
+      "unknown": "Unexpected error."
+    },
+    "abort": {
+      "single_instance_allowed": "Ginko is already configured.",
+      "reauth_successful": "API key updated.",
+      "reconfigure_successful": "API key updated."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Ginko options",
+        "description": "Stop names to follow; the next step shows their physical stops and directions.",
+        "data": {
+          "names": "Stop names",
+          "nb_departures": "Number of departures per line",
+          "scan_interval": "Refresh interval"
+        }
+      },
+      "quays": {
+        "title": "Directions",
+        "description": "Tick the physical stops to follow. Each one serves a single direction; \"(arrivée)\" marks the arrival platform of a terminus.",
+        "data": { "stops": "Physical stops" }
+      }
+    },
+    "error": {
+      "invalid_stops": "Select at least one valid stop."
+    },
+    "abort": {
+      "invalid_auth": "Invalid or expired API key: replace it first (Reconfigure).",
+      "cannot_connect": "Unable to reach the Ginko API.",
+      "unknown": "Unexpected error."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "departure": { "name": "{line} → {destination}" },
+      "departure_rank": { "name": "{line} → {destination} (departure {rank})" },
+      "traffic": { "name": "Traffic info" }
+    }
+  }
+}
