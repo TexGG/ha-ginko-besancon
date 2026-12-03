@@ -49,4 +49,4 @@ Les images de `custom_components/ginko/brand/` sont générées depuis `brand-so
 
 1. Mettez à jour `version` dans `custom_components/ginko/manifest.json` et ajoutez une entrée dans `CHANGELOG.md`.
 2. Vérifiez que les workflows **Validate** (HACS), **Validate with hassfest** et **Tests** passent.
-3. Créez une **release GitHub complète** dont le tag est identique à la version du manifest, par exemple `1.0.0`. Un simple tag ne suffit pas : le Marketplace lit la dernière release.
+3. Créez une **release GitHub complète** dont le tag est identique à la version du manifest, par exemple `1.0.0`, et dont le titre porte le préfixe `v`, par exemple `v1.0.0`. Un simple tag ne suffit pas : le Marketplace lit la dernière release.
