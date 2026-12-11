@@ -207,6 +207,8 @@ class GinkoTrafficSensor(GinkoEntity, SensorEntity):
 
     _attr_translation_key = "traffic"
     _attr_icon = "mdi:alert-circle-outline"
+    # Message texts can be long: keep them out of the recorder database.
+    _unrecorded_attributes = frozenset({"perturbations"})
 
     def __init__(self, coordinator: GinkoCoordinator, stop_id: str) -> None:
         """Initialize the sensor."""

@@ -324,3 +324,11 @@ async def test_expired_key_starts_reauth(
     assert hass.states.get(T1).state == STATE_UNAVAILABLE
     flows = hass.config_entries.flow.async_progress()
     assert [f["context"]["source"] for f in flows] == ["reauth"]
+
+
+def test_large_attributes_not_recorded() -> None:
+    """Departure lists and traffic message texts stay out of the recorder."""
+    from custom_components.ginko.sensor import GinkoDepartureSensor, GinkoTrafficSensor
+
+    assert "passages" in GinkoDepartureSensor._unrecorded_attributes
+    assert "perturbations" in GinkoTrafficSensor._unrecorded_attributes
