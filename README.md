@@ -38,8 +38,8 @@ Toutes les lignes du réseau sont couvertes, urbaines et périurbaines, bus et t
 
 - **Home Assistant 2026.9 ou plus récent.**
 - **Une clé d'API Ginko**, gratuite :
-  - **clé temporaire** valable 24 h, à générer sur <https://api.ginko.voyage/> (saisie de chiffres anti-robot), idéale pour essayer ;
-  - **clé permanente**, à demander par e-mail à `ginko.support-ssi@keolis.com` avec l'objet « Demande de clé API ».
+  - **clé temporaire** valable 24 h, à générer sur <https://api.ginko.voyage/#CleTemporaire> (saisie de chiffres anti-robot), idéale pour essayer ;
+  - **clé permanente**, à demander en suivant les intructions sur <https://api.ginko.voyage/>.
 
 ## Installation
 
